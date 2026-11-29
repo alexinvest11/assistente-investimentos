@@ -1,45 +1,5 @@
 [
   {
-    "date": "2026-11-16 17:43",
-    "tips": {
-      "crypto": null,
-      "stocks": {
-        "ticker": "PETR4.SA",
-        "name": "PETROBRAS   PN      N2",
-        "price": 44.07,
-        "change_pct": -2.72,
-        "currency": "BRL",
-        "dividend_yield": 0.0809,
-        "pe_ratio": 4.0027246,
-        "sector": "Energy",
-        "market_cap": 602149814272,
-        "news": [
-          "Petrobras Moves to Strengthen Ethanol Logistics With Logum Deal",
-          "Petrobras Stock After Q3 Earnings - Buy, Sell or Hold for Now?",
-          "Hoskinson and Cardano Foundation CEO Clash Over Accountability and Veridian Shares"
-        ],
-        "score": 60.0,
-        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.1% ao ano). Nas notícias recentes: \"Petrobras Moves to Strengthen Ethanol Logistics With Logum Deal\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "stock"
-      },
-      "fiis": {
-        "ticker": "BTLG11.SA",
-        "name": "FII BTLG    CI",
-        "price": 97.58,
-        "change_pct": -1.18,
-        "currency": "BRL",
-        "dividend_yield": 0.0984,
-        "pe_ratio": 90.10158,
-        "sector": "Real Estate",
-        "market_cap": 6771041792,
-        "news": [],
-        "score": 45.0,
-        "reason": "O fundo imobiliário FII BTLG    CI (BTLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.8% ao ano) e o preço está relativamente estável. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "fii"
-      }
-    }
-  },
-  {
     "date": "2026-11-17 01:21",
     "tips": {
       "crypto": null,
@@ -1769,6 +1729,64 @@
         "currency": "BRL",
         "dividend_yield": 0.0643,
         "pe_ratio": 8.816794,
+        "sector": "Industrials",
+        "market_cap": 38281265152,
+        "news": [
+          "Forward Air (FWRD) Q3 Earnings Top Estimates",
+          "Localiza Rent A Car SA - Sponsored ADR (LZRFY) Earnings Expected to Grow: Should You Buy?",
+          "Localiza Rent A Car SA - Sponsored ADR (LZRFY) Surges 6.8%: Is This an Indication of Further Gains?"
+        ],
+        "score": 65.0,
+        "reason": "A ação LOCALIZA    ON      NM (RENT3.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 6.4% ao ano) e o preço subiu 2.6% recentemente. Nas notícias recentes: \"Forward Air (FWRD) Q3 Earnings Top Estimates\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "stock"
+      },
+      "fiis": {
+        "ticker": "MXRF11.SA",
+        "name": "FII MAXI RENCI",
+        "price": 8.96,
+        "change_pct": 3.11,
+        "currency": "BRL",
+        "dividend_yield": 0.1272,
+        "pe_ratio": 12.8,
+        "sector": "Real Estate",
+        "market_cap": 4127223552,
+        "news": [],
+        "score": 60.0,
+        "reason": "O fundo imobiliário FII MAXI RENCI (MXRF11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 12.7% ao ano) e o preço subiu 3.1% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "fii"
+      }
+    }
+  },
+  {
+    "date": "2026-11-29 19:45",
+    "tips": {
+      "crypto": {
+        "ticker": "BTC-USD",
+        "name": "Bitcoin USD",
+        "price": 60335.78,
+        "change_pct": 1.71,
+        "currency": "USD",
+        "dividend_yield": null,
+        "pe_ratio": null,
+        "sector": null,
+        "market_cap": 1214616698880,
+        "news": [
+          "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+          "Are Crypto Transactions Taxable? Here's What To Know",
+          "Israel Discount Bank beats Leumi to bank Bitcoin trading, charging 2% a trade"
+        ],
+        "score": 40.0,
+        "reason": "Bitcoin USD (BTC-USD) teve variação de 1.7%. Foi destacada entre as principais criptomoedas do momento. Nas notícias recentes: \"Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+        "kind": "crypto"
+      },
+      "stocks": {
+        "ticker": "RENT3.SA",
+        "name": "LOCALIZA    ON      NM",
+        "price": 34.65,
+        "change_pct": 2.61,
+        "currency": "BRL",
+        "dividend_yield": 0.0643,
+        "pe_ratio": 8.772152,
         "sector": "Industrials",
         "market_cap": 38281265152,
         "news": [

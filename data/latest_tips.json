@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-11-29T11:16:58.224425",
+  "updated_at": "2026-11-29T19:45:13.604841",
   "tips": {
-    "crypto": null,
+    "crypto": {
+      "ticker": "BTC-USD",
+      "name": "Bitcoin USD",
+      "price": 60335.78,
+      "change_pct": 1.71,
+      "currency": "USD",
+      "dividend_yield": null,
+      "pe_ratio": null,
+      "sector": null,
+      "market_cap": 1214616698880,
+      "news": [
+        "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+        "Are Crypto Transactions Taxable? Here's What To Know",
+        "Israel Discount Bank beats Leumi to bank Bitcoin trading, charging 2% a trade"
+      ],
+      "score": 40.0,
+      "reason": "Bitcoin USD (BTC-USD) teve variação de 1.7%. Foi destacada entre as principais criptomoedas do momento. Nas notícias recentes: \"Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+      "kind": "crypto"
+    },
     "stocks": {
       "ticker": "RENT3.SA",
       "name": "LOCALIZA    ON      NM",
@@ -9,7 +27,7 @@
       "change_pct": 2.61,
       "currency": "BRL",
       "dividend_yield": 0.0643,
-      "pe_ratio": 8.816794,
+      "pe_ratio": 8.772152,
       "sector": "Industrials",
       "market_cap": 38281265152,
       "news": [
