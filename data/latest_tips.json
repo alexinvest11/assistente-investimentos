@@ -1,14 +1,32 @@
 {
-  "updated_at": "2026-11-30T23:50:51.350659",
+  "updated_at": "2026-12-01T13:18:29.700720",
   "tips": {
-    "crypto": null,
+    "crypto": {
+      "ticker": "BTC-USD",
+      "name": "Bitcoin USD",
+      "price": 60892.72,
+      "change_pct": 2.28,
+      "currency": "USD",
+      "dividend_yield": null,
+      "pe_ratio": null,
+      "sector": null,
+      "market_cap": 1225416769536,
+      "news": [
+        "AI may have found a crack in quantum-proof encryption",
+        "Gold in 2027: The Royal Mint's Stuart O'Reilly reveals the forces shaping the price",
+        "Coinbase Stock Could Benefit From the Next Cryptocurrency Rally"
+      ],
+      "score": 55.0,
+      "reason": "Bitcoin USD (BTC-USD) está em alta de 2.3%. Foi a que teve melhor movimento entre as criptomoedas acompanhadas. Nas notícias recentes: \"AI may have found a crack in quantum-proof encryption\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+      "kind": "crypto"
+    },
     "stocks": {
       "ticker": "PETR4.SA",
       "name": "PETROBRAS   PN      N2",
       "price": 41.83,
       "change_pct": -0.74,
       "currency": "BRL",
-      "dividend_yield": 0.087,
+      "dividend_yield": 0.0876,
       "pe_ratio": 3.7992735,
       "sector": "Energy",
       "market_cap": 571543650304,
@@ -18,7 +36,7 @@
         "Ultrapar Outperforms Petrobras YTD: Why PBR Still Has the Edge"
       ],
       "score": 65.0,
-      "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.7% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"The 3 Highest-Yielding Dividend Stocks in Bridgewater’s Top Holdings\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.8% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"The 3 Highest-Yielding Dividend Stocks in Bridgewater’s Top Holdings\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "stock"
     },
     "fiis": {
@@ -27,13 +45,13 @@
       "price": 105.66,
       "change_pct": 2.72,
       "currency": "BRL",
-      "dividend_yield": 0.098,
+      "dividend_yield": 0.09539999999999998,
       "pe_ratio": 71.39189,
       "sector": "Real Estate",
       "market_cap": 3046034176,
       "news": [],
       "score": 60.0,
-      "reason": "O fundo imobiliário FII VINCI SCCI (VISC11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.8% ao ano) e o preço subiu 2.7% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "reason": "O fundo imobiliário FII VINCI SCCI (VISC11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.5% ao ano) e o preço subiu 2.7% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "fii"
     }
   }
