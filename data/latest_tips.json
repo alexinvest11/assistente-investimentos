@@ -1,39 +1,39 @@
 {
-  "updated_at": "2026-12-02T12:06:06.616393",
+  "updated_at": "2026-12-03T15:27:21.413713",
   "tips": {
     "crypto": null,
     "stocks": {
       "ticker": "PETR4.SA",
       "name": "PETROBRAS   PN      N2",
-      "price": 41.79,
-      "change_pct": -0.1,
+      "price": 41.03,
+      "change_pct": -1.87,
       "currency": "BRL",
-      "dividend_yield": 0.0877,
-      "pe_ratio": 3.724599,
+      "dividend_yield": 0.0876,
+      "pe_ratio": 3.726612,
       "sector": "Energy",
-      "market_cap": 570997080064,
+      "market_cap": 560612835328,
       "news": [
+        "Brazil ties Venezuela's $1bn debt to energy deals as Petrobras eyes return",
         "Petrobras Eyes Logistics Expansion to Tap Brazil's Fuel Demand",
-        "The 3 Highest-Yielding Dividend Stocks in Bridgewater’s Top Holdings",
-        "Petrobras Stock And Oil Supply Signals That Could Shift Integrated Energy Shares"
+        "The 3 Highest-Yielding Dividend Stocks in Bridgewater’s Top Holdings"
       ],
       "score": 65.0,
-      "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.8% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"Petrobras Eyes Logistics Expansion to Tap Brazil's Fuel Demand\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.8% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"Brazil ties Venezuela's $1bn debt to energy deals as Petrobras eyes return\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "stock"
     },
     "fiis": {
-      "ticker": "MXRF11.SA",
-      "name": "FII MAXI RENCI",
-      "price": 8.8,
-      "change_pct": -1.79,
+      "ticker": "HGLG11.SA",
+      "name": "FII HGLG PAXCI",
+      "price": 143.41,
+      "change_pct": 0.27,
       "currency": "BRL",
-      "dividend_yield": 0.1295,
-      "pe_ratio": 12.571429,
+      "dividend_yield": 0.09820000000000001,
+      "pe_ratio": 9.842828,
       "sector": "Real Estate",
-      "market_cap": 4053523200,
+      "market_cap": 4845476352,
       "news": [],
-      "score": 45.0,
-      "reason": "O fundo imobiliário FII MAXI RENCI (MXRF11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 13.0% ao ano) e o preço está relativamente estável. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "score": 50.0,
+      "reason": "O fundo imobiliário FII HGLG PAXCI (HGLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.8% ao ano) e o preço está em leve alta (0.3%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "fii"
     }
   }
