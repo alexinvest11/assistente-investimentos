@@ -1,39 +1,39 @@
 {
-  "updated_at": "2026-12-03T15:27:21.413713",
+  "updated_at": "2026-12-04T08:48:35.530341",
   "tips": {
     "crypto": null,
     "stocks": {
       "ticker": "PETR4.SA",
       "name": "PETROBRAS   PN      N2",
-      "price": 41.03,
-      "change_pct": -1.87,
+      "price": 41.81,
+      "change_pct": 0.05,
       "currency": "BRL",
-      "dividend_yield": 0.0876,
-      "pe_ratio": 3.726612,
+      "dividend_yield": 0.0885,
+      "pe_ratio": 3.6889482,
       "sector": "Energy",
-      "market_cap": 560612835328,
+      "market_cap": 565531705344,
       "news": [
         "Brazil ties Venezuela's $1bn debt to energy deals as Petrobras eyes return",
         "Petrobras Eyes Logistics Expansion to Tap Brazil's Fuel Demand",
         "The 3 Highest-Yielding Dividend Stocks in Bridgewater’s Top Holdings"
       ],
-      "score": 65.0,
-      "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.8% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"Brazil ties Venezuela's $1bn debt to energy deals as Petrobras eyes return\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "score": 70.0,
+      "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.8% ao ano) e o preço está em leve alta (0.1%). Nas notícias recentes: \"Brazil ties Venezuela's $1bn debt to energy deals as Petrobras eyes return\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "stock"
     },
     "fiis": {
-      "ticker": "HGLG11.SA",
-      "name": "FII HGLG PAXCI",
-      "price": 143.41,
-      "change_pct": 0.27,
+      "ticker": "XPLG11.SA",
+      "name": "FII XP LOG  CI",
+      "price": 88.7,
+      "change_pct": 0.65,
       "currency": "BRL",
-      "dividend_yield": 0.09820000000000001,
-      "pe_ratio": 9.842828,
+      "dividend_yield": 0.1119,
+      "pe_ratio": 17.37747,
       "sector": "Real Estate",
-      "market_cap": 4845476352,
+      "market_cap": 3518579456,
       "news": [],
       "score": 50.0,
-      "reason": "O fundo imobiliário FII HGLG PAXCI (HGLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.8% ao ano) e o preço está em leve alta (0.3%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "reason": "O fundo imobiliário FII XP LOG  CI (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.2% ao ano) e o preço está em leve alta (0.7%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "fii"
     }
   }
