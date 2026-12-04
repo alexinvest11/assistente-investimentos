@@ -1,39 +1,39 @@
 {
-  "updated_at": "2026-12-04T08:48:35.530341",
+  "updated_at": "2026-12-04T17:35:31.578437",
   "tips": {
     "crypto": null,
     "stocks": {
       "ticker": "PETR4.SA",
       "name": "PETROBRAS   PN      N2",
-      "price": 41.81,
+      "price": 41.41,
       "change_pct": 0.05,
       "currency": "BRL",
       "dividend_yield": 0.0885,
-      "pe_ratio": 3.6889482,
+      "pe_ratio": 3.761126,
       "sector": "Energy",
-      "market_cap": 565531705344,
+      "market_cap": 565804924928,
       "news": [
-        "Brazil ties Venezuela's $1bn debt to energy deals as Petrobras eyes return",
-        "Petrobras Eyes Logistics Expansion to Tap Brazil's Fuel Demand",
-        "The 3 Highest-Yielding Dividend Stocks in Bridgewater’s Top Holdings"
+        "What KNOT Offshore Partners (KNOP) Said on Its Q3 Earnings Call",
+        "KNOT Offshore Partners GP LLC (KNOP) (Q3 2026) Earnings Call Highlights: Strong Utilization, ...",
+        "KNOT Offshore Partners posts lower Q3 profit and raises payout again"
       ],
       "score": 70.0,
-      "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.8% ao ano) e o preço está em leve alta (0.1%). Nas notícias recentes: \"Brazil ties Venezuela's $1bn debt to energy deals as Petrobras eyes return\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.8% ao ano) e o preço está em leve alta (0.1%). Nas notícias recentes: \"What KNOT Offshore Partners (KNOP) Said on Its Q3 Earnings Call\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "stock"
     },
     "fiis": {
       "ticker": "XPLG11.SA",
       "name": "FII XP LOG  CI",
-      "price": 88.7,
-      "change_pct": 0.65,
+      "price": 88.16,
+      "change_pct": 0.26,
       "currency": "BRL",
       "dividend_yield": 0.1119,
-      "pe_ratio": 17.37747,
+      "pe_ratio": 17.422926,
       "sector": "Real Estate",
-      "market_cap": 3518579456,
+      "market_cap": 3527783168,
       "news": [],
       "score": 50.0,
-      "reason": "O fundo imobiliário FII XP LOG  CI (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.2% ao ano) e o preço está em leve alta (0.7%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "reason": "O fundo imobiliário FII XP LOG  CI (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.2% ao ano) e o preço está em leve alta (0.3%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "fii"
     }
   }
