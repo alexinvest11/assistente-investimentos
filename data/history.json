@@ -1,45 +1,5 @@
 [
   {
-    "date": "2026-11-20 00:04",
-    "tips": {
-      "crypto": null,
-      "stocks": {
-        "ticker": "PETR4.SA",
-        "name": "PETROBRAS   PN      N2",
-        "price": 42.67,
-        "change_pct": -1.16,
-        "currency": "BRL",
-        "dividend_yield": 0.0849,
-        "pe_ratio": 3.8755674,
-        "sector": "Energy",
-        "market_cap": 583020904448,
-        "news": [
-          "Is This Still an \"AI\" Driven Market?",
-          "Mercosur’s Tax Break Is Fueling Brazil’s Oil Push Into Europe",
-          "Petrobras Awards $410M Subsea Contract to Expand Brazil Operations"
-        ],
-        "score": 65.0,
-        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.5% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"Is This Still an \"AI\" Driven Market?\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "stock"
-      },
-      "fiis": {
-        "ticker": "HGRE11.SA",
-        "name": "FII HGRE PAXCI",
-        "price": 111.02,
-        "change_pct": 0.23,
-        "currency": "BRL",
-        "dividend_yield": 0.09210000000000002,
-        "pe_ratio": 17.428572,
-        "sector": "Real Estate",
-        "market_cap": 1312008448,
-        "news": [],
-        "score": 50.0,
-        "reason": "O fundo imobiliário FII HGRE PAXCI (HGRE11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.2% ao ano) e o preço está em leve alta (0.2%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "fii"
-      }
-    }
-  },
-  {
     "date": "2026-11-20 07:55",
     "tips": {
       "crypto": null,
@@ -1793,6 +1753,64 @@
         "news": [],
         "score": 50.0,
         "reason": "O fundo imobiliário FII XP LOG  CI (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.2% ao ano) e o preço está em leve alta (0.6%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "fii"
+      }
+    }
+  },
+  {
+    "date": "2026-12-05 08:39",
+    "tips": {
+      "crypto": {
+        "ticker": "BNB-USD",
+        "name": "BNB USD",
+        "price": 445.44,
+        "change_pct": 3.87,
+        "currency": "USD",
+        "dividend_yield": null,
+        "pe_ratio": null,
+        "sector": null,
+        "market_cap": 58486878208,
+        "news": [
+          "Big Crypto Backers Try to Ease Panic",
+          "Beyond Bitcoin: These large-cap cryptos are at heavy discounts heading into 2027",
+          "Trump-Backed World Liberty's WLFI Crashes 52%, USD1 Loses Dollar Peg — What's Behind The $75M Loan?"
+        ],
+        "score": 35.0,
+        "reason": "BNB USD (BNB-USD) está em alta de 3.9%. Foi a que teve melhor movimento entre as criptomoedas acompanhadas. Nas notícias recentes: \"Big Crypto Backers Try to Ease Panic\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+        "kind": "crypto"
+      },
+      "stocks": {
+        "ticker": "PETR4.SA",
+        "name": "PETROBRAS   PN      N2",
+        "price": NaN,
+        "change_pct": NaN,
+        "currency": "BRL",
+        "dividend_yield": 0.0877,
+        "pe_ratio": 3.7947319,
+        "sector": "Energy",
+        "market_cap": 570860437504,
+        "news": [
+          "5 High Dividend Stocks Picked By Billionaire Ray Dalio",
+          "KNOT Offshore: 3 Key Takeaways for Long-Term Investors",
+          "What KNOT Offshore Partners (KNOP) Said on Its Q3 Earnings Call"
+        ],
+        "score": 60.0,
+        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.8% ao ano). Nas notícias recentes: \"5 High Dividend Stocks Picked By Billionaire Ray Dalio\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "stock"
+      },
+      "fiis": {
+        "ticker": "HGLG11.SA",
+        "name": "FII HGLG PAXCI  ER",
+        "price": NaN,
+        "change_pct": NaN,
+        "currency": "BRL",
+        "dividend_yield": 0.0983,
+        "pe_ratio": 9.8009615,
+        "sector": "Real Estate",
+        "market_cap": 4824865792,
+        "news": [],
+        "score": 40.0,
+        "reason": "O fundo imobiliário FII HGLG PAXCI  ER (HGLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.8% ao ano). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
         "kind": "fii"
       }
     }
