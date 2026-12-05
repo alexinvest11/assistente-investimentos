@@ -1,45 +1,5 @@
 [
   {
-    "date": "2026-11-19 17:51",
-    "tips": {
-      "crypto": null,
-      "stocks": {
-        "ticker": "PETR4.SA",
-        "name": "PETROBRAS   PN      N2",
-        "price": 42.85,
-        "change_pct": -0.74,
-        "currency": "BRL",
-        "dividend_yield": 0.0849,
-        "pe_ratio": 3.819073,
-        "sector": "Energy",
-        "market_cap": 585480339456,
-        "news": [
-          "Petrobras Awards $410M Subsea Contract to Expand Brazil Operations",
-          "PBR Q3 Earnings Call Highlights Output Growth and Pricing Scrutiny",
-          "UGP Stock After Q3 Earnings: Buy, Sell or Hold for Now?"
-        ],
-        "score": 65.0,
-        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.5% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"Petrobras Awards $410M Subsea Contract to Expand Brazil Operations\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "stock"
-      },
-      "fiis": {
-        "ticker": "HGRE11.SA",
-        "name": "FII HGRE PAXCI",
-        "price": 110.85,
-        "change_pct": 0.08,
-        "currency": "BRL",
-        "dividend_yield": 0.09210000000000002,
-        "pe_ratio": 17.401884,
-        "sector": "Real Estate",
-        "market_cap": 1309999488,
-        "news": [],
-        "score": 50.0,
-        "reason": "O fundo imobiliário FII HGRE PAXCI (HGRE11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.2% ao ano) e o preço está em leve alta (0.1%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "fii"
-      }
-    }
-  },
-  {
     "date": "2026-11-20 00:04",
     "tips": {
       "crypto": null,
@@ -1793,6 +1753,46 @@
         "news": [],
         "score": 50.0,
         "reason": "O fundo imobiliário FII XP LOG  CI (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.2% ao ano) e o preço está em leve alta (0.3%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "fii"
+      }
+    }
+  },
+  {
+    "date": "2026-12-05 00:25",
+    "tips": {
+      "crypto": null,
+      "stocks": {
+        "ticker": "PETR4.SA",
+        "name": "PETROBRAS   PN      N2",
+        "price": 41.78,
+        "change_pct": 0.94,
+        "currency": "BRL",
+        "dividend_yield": 0.0885,
+        "pe_ratio": 3.7237074,
+        "sector": "Energy",
+        "market_cap": 570860437504,
+        "news": [
+          "KNOT Offshore: 3 Key Takeaways for Long-Term Investors",
+          "What KNOT Offshore Partners (KNOP) Said on Its Q3 Earnings Call",
+          "KNOT Offshore Partners GP LLC (KNOP) (Q3 2026) Earnings Call Highlights: Strong Utilization, ..."
+        ],
+        "score": 70.0,
+        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.8% ao ano) e o preço está em leve alta (0.9%). Nas notícias recentes: \"KNOT Offshore: 3 Key Takeaways for Long-Term Investors\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "stock"
+      },
+      "fiis": {
+        "ticker": "XPLG11.SA",
+        "name": "FII XP LOG  CI",
+        "price": 88.45,
+        "change_pct": 0.59,
+        "currency": "BRL",
+        "dividend_yield": 0.1119,
+        "pe_ratio": 17.480236,
+        "sector": "Real Estate",
+        "market_cap": 3539387392,
+        "news": [],
+        "score": 50.0,
+        "reason": "O fundo imobiliário FII XP LOG  CI (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.2% ao ano) e o preço está em leve alta (0.6%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
         "kind": "fii"
       }
     }
