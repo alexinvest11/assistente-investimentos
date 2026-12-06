@@ -1,45 +1,5 @@
 [
   {
-    "date": "2026-11-20 22:53",
-    "tips": {
-      "crypto": null,
-      "stocks": {
-        "ticker": "PETR4.SA",
-        "name": "PETROBRAS   PN      N2",
-        "price": 42.67,
-        "change_pct": -1.16,
-        "currency": "BRL",
-        "dividend_yield": 0.0859,
-        "pe_ratio": 3.8755674,
-        "sector": "Energy",
-        "market_cap": 583020904448,
-        "news": [
-          "Constellation Oil Services Holding SA (FRA:QG21) (Q3 2026) Earnings Call Highlights: EBITDA ...",
-          "Cheniere Energy: 3 Key Takeaways for Long-Term Investors",
-          "Can PBR's 280,000-BPD Capacity Expansion Drive Cash Flow Growth?"
-        ],
-        "score": 65.0,
-        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.6% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"Constellation Oil Services Holding SA (FRA:QG21) (Q3 2026) Earnings Call Highlights: EBITDA ...\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "stock"
-      },
-      "fiis": {
-        "ticker": "HGRE11.SA",
-        "name": "FII HGRE PAXCI",
-        "price": 111.02,
-        "change_pct": 0.23,
-        "currency": "BRL",
-        "dividend_yield": 0.0919,
-        "pe_ratio": 17.428572,
-        "sector": "Real Estate",
-        "market_cap": 1312008448,
-        "news": [],
-        "score": 50.0,
-        "reason": "O fundo imobiliário FII HGRE PAXCI (HGRE11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.2% ao ano) e o preço está em leve alta (0.2%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "fii"
-      }
-    }
-  },
-  {
     "date": "2026-11-21 03:40",
     "tips": {
       "crypto": null,
@@ -1779,6 +1739,64 @@
     "date": "2026-12-05 23:39",
     "tips": {
       "crypto": null,
+      "stocks": {
+        "ticker": "PETR4.SA",
+        "name": "PETROBRAS   PN      N2",
+        "price": 41.78,
+        "change_pct": 0.94,
+        "currency": "BRL",
+        "dividend_yield": 0.0877,
+        "pe_ratio": 3.7947319,
+        "sector": "Energy",
+        "market_cap": 570860437504,
+        "news": [
+          "5 High Dividend Stocks Picked By Billionaire Ray Dalio",
+          "KNOT Offshore: 3 Key Takeaways for Long-Term Investors",
+          "What KNOT Offshore Partners (KNOP) Said on Its Q3 Earnings Call"
+        ],
+        "score": 70.0,
+        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.8% ao ano) e o preço está em leve alta (0.9%). Nas notícias recentes: \"5 High Dividend Stocks Picked By Billionaire Ray Dalio\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "stock"
+      },
+      "fiis": {
+        "ticker": "XPLG11.SA",
+        "name": "FII XP LOG  CI  ER",
+        "price": 88.45,
+        "change_pct": 0.59,
+        "currency": "BRL",
+        "dividend_yield": 0.1112,
+        "pe_ratio": 17.480236,
+        "sector": "Real Estate",
+        "market_cap": 3539387392,
+        "news": [],
+        "score": 50.0,
+        "reason": "O fundo imobiliário FII XP LOG  CI  ER (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.1% ao ano) e o preço está em leve alta (0.6%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "fii"
+      }
+    }
+  },
+  {
+    "date": "2026-12-06 05:01",
+    "tips": {
+      "crypto": {
+        "ticker": "BNB-USD",
+        "name": "BNB USD",
+        "price": 437.7,
+        "change_pct": 2.06,
+        "currency": "USD",
+        "dividend_yield": null,
+        "pe_ratio": null,
+        "sector": null,
+        "market_cap": 57752891392,
+        "news": [
+          "Big Crypto Backers Try to Ease Panic",
+          "Beyond Bitcoin: These large-cap cryptos are at heavy discounts heading into 2027",
+          "Trump-Backed World Liberty's WLFI Crashes 52%, USD1 Loses Dollar Peg — What's Behind The $75M Loan?"
+        ],
+        "score": 35.0,
+        "reason": "BNB USD (BNB-USD) está em alta de 2.1%. Foi a que teve melhor movimento entre as criptomoedas acompanhadas. Nas notícias recentes: \"Big Crypto Backers Try to Ease Panic\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+        "kind": "crypto"
+      },
       "stocks": {
         "ticker": "PETR4.SA",
         "name": "PETROBRAS   PN      N2",
