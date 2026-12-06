@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-06T14:16:40.249905",
+  "updated_at": "2026-12-06T22:12:12.739619",
   "tips": {
     "crypto": {
       "ticker": "BTC-USD",
       "name": "Bitcoin USD",
-      "price": 45940.39,
-      "change_pct": 6.79,
+      "price": 46321.69,
+      "change_pct": 7.68,
       "currency": "USD",
       "dividend_yield": null,
       "pe_ratio": null,
       "sector": null,
-      "market_cap": 927140151296,
+      "market_cap": 929773322240,
       "news": [
         "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
-        "Bitcoin’s Loss Could Be Gold’s Gain: Peter Schiff Predicts Crypto Collapse Will Send Gold Higher",
-        "Elon Musk Agrees Bitcoin is ‘Extremely Safe’ From Quantum and AI Encryption Risk"
+        "Crypto Sentiment Just Hit a Record Low. Why That Could Be Good News for Bitcoin Investors.",
+        "Coinbase Global (COIN) Issued A $250 Million Bitcoin Backed Loan That Draws Scrutiny"
       ],
       "score": 75.0,
-      "reason": "Bitcoin USD (BTC-USD) subiu bastante nos últimos dias (6.8%). Por isso chamou atenção entre as principais criptomoedas. Nas notícias recentes: \"Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+      "reason": "Bitcoin USD (BTC-USD) subiu bastante nos últimos dias (7.7%). Por isso chamou atenção entre as principais criptomoedas. Nas notícias recentes: \"Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
       "kind": "crypto"
     },
     "stocks": {
