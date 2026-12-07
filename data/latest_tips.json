@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-06T22:12:12.739619",
+  "updated_at": "2026-12-07T03:55:22.605416",
   "tips": {
     "crypto": {
       "ticker": "BTC-USD",
       "name": "Bitcoin USD",
-      "price": 46321.69,
-      "change_pct": 7.68,
+      "price": 47124.31,
+      "change_pct": 9.54,
       "currency": "USD",
       "dividend_yield": null,
       "pe_ratio": null,
       "sector": null,
-      "market_cap": 929773322240,
+      "market_cap": 947587383296,
       "news": [
-        "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
-        "Crypto Sentiment Just Hit a Record Low. Why That Could Be Good News for Bitcoin Investors.",
-        "Coinbase Global (COIN) Issued A $250 Million Bitcoin Backed Loan That Draws Scrutiny"
+        "Dow Jones Futures Fall As 23-Hour Stock Trading Begins; Nvidia In Focus",
+        "Harvard Dropped the AI Bomb in November, and Bitcoin Just Paid the Price",
+        "3 US Economic Events That Could Make or Break Bitcoin's Bounce This Week"
       ],
       "score": 75.0,
-      "reason": "Bitcoin USD (BTC-USD) subiu bastante nos últimos dias (7.7%). Por isso chamou atenção entre as principais criptomoedas. Nas notícias recentes: \"Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+      "reason": "Bitcoin USD (BTC-USD) subiu bastante nos últimos dias (9.5%). Por isso chamou atenção entre as principais criptomoedas. Nas notícias recentes: \"Dow Jones Futures Fall As 23-Hour Stock Trading Begins; Nvidia In Focus\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
       "kind": "crypto"
     },
     "stocks": {
