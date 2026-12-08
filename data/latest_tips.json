@@ -1,57 +1,57 @@
 {
-  "updated_at": "2026-12-07T14:30:08.671932",
+  "updated_at": "2026-12-08T03:55:02.413571",
   "tips": {
     "crypto": {
-      "ticker": "ETH-USD",
-      "name": "Ethereum USD",
-      "price": 1450.7,
-      "change_pct": 1.36,
+      "ticker": "BTC-USD",
+      "name": "Bitcoin USD",
+      "price": 46994.2,
+      "change_pct": 1.26,
       "currency": "USD",
       "dividend_yield": null,
       "pe_ratio": null,
       "sector": null,
-      "market_cap": 177137352704,
+      "market_cap": 945744969728,
       "news": [
-        "Bitmine Purchases More Ethereum Despite Volatility",
-        "Bitcoin Pares Gains as Concerns Over Cryptocurrency Outlook Persist",
-        "As bitcoin prices steady, could AI threaten the crypto asset's cryptography?"
+        "Stock market today: Dow, S&P 500, Nasdaq fall as Nvidia leads chip stocks lower, Tesla stock sinks",
+        "Kraken takes another step closer to becoming a trust bank",
+        "Trump Media hit with margin call on bitcoin-backed loan"
       ],
-      "score": 35.0,
-      "reason": "Ethereum USD (ETH-USD) teve variação de 1.4%. Foi destacada entre as principais criptomoedas do momento. Nas notícias recentes: \"Bitmine Purchases More Ethereum Despite Volatility\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+      "score": 40.0,
+      "reason": "Bitcoin USD (BTC-USD) teve variação de 1.3%. Foi destacada entre as principais criptomoedas do momento. Nas notícias recentes: \"Stock market today: Dow, S&P 500, Nasdaq fall as Nvidia leads chip stocks lower, Tesla stock sinks\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
       "kind": "crypto"
     },
     "stocks": {
       "ticker": "PETR4.SA",
       "name": "PETROBRAS   PN      N2",
-      "price": 42.48,
-      "change_pct": 1.68,
+      "price": 41.78,
+      "change_pct": 0.94,
       "currency": "BRL",
-      "dividend_yield": 0.0877,
-      "pe_ratio": 3.786096,
+      "dividend_yield": 0.08689999999999999,
+      "pe_ratio": 3.8310626,
       "sector": "Energy",
-      "market_cap": 580424892416,
+      "market_cap": 576325812224,
       "news": [
-        "Petrobras: 3 Key Takeaways for Long-Term Investors",
-        "5 High Dividend Stocks Picked By Billionaire Ray Dalio",
-        "KNOT Offshore: 3 Key Takeaways for Long-Term Investors"
+        "BP Secures New Venezuela License: Here's How It Fuels Upstream Growth",
+        "Petrobras Eyes Better Buzios Output With New Seismic Contract",
+        "Petrobras: 3 Key Takeaways for Long-Term Investors"
       ],
       "score": 70.0,
-      "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.8% ao ano) e o preço está em leve alta (1.7%). Nas notícias recentes: \"Petrobras: 3 Key Takeaways for Long-Term Investors\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.7% ao ano) e o preço está em leve alta (0.9%). Nas notícias recentes: \"BP Secures New Venezuela License: Here's How It Fuels Upstream Growth\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "stock"
     },
     "fiis": {
       "ticker": "XPLG11.SA",
       "name": "FII XP LOG  CI  ER",
-      "price": 88.88,
-      "change_pct": 0.49,
+      "price": 88.45,
+      "change_pct": 0.59,
       "currency": "BRL",
       "dividend_yield": 0.1112,
-      "pe_ratio": 17.565218,
+      "pe_ratio": 17.519764,
       "sector": "Real Estate",
-      "market_cap": 3556594176,
+      "market_cap": 3547390720,
       "news": [],
       "score": 50.0,
-      "reason": "O fundo imobiliário FII XP LOG  CI  ER (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.1% ao ano) e o preço está em leve alta (0.5%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "reason": "O fundo imobiliário FII XP LOG  CI  ER (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.1% ao ano) e o preço está em leve alta (0.6%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "fii"
     }
   }
