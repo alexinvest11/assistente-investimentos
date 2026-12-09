@@ -1,63 +1,5 @@
 [
   {
-    "date": "2026-11-23 01:16",
-    "tips": {
-      "crypto": {
-        "ticker": "BTC-USD",
-        "name": "Bitcoin USD",
-        "price": 60919.03,
-        "change_pct": 1.37,
-        "currency": "USD",
-        "dividend_yield": null,
-        "pe_ratio": null,
-        "sector": null,
-        "market_cap": 1227175493632,
-        "news": [
-          "XRP’s Next 10 Years: Is It One to Buy, Hold or Avoid?",
-          "Crypto Market Today, Nov. 22: Bitcoin Reclaims $60,000 After $1.8 Billion Liquidation Wipeout. Is the Worst Over?",
-          "Can Bitcoin Still Reach $1 Million by 2035?"
-        ],
-        "score": 40.0,
-        "reason": "Bitcoin USD (BTC-USD) teve variação de 1.4%. Foi destacada entre as principais criptomoedas do momento. Nas notícias recentes: \"XRP’s Next 10 Years: Is It One to Buy, Hold or Avoid?\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
-        "kind": "crypto"
-      },
-      "stocks": {
-        "ticker": "PETR4.SA",
-        "name": "PETROBRAS   PN      N2",
-        "price": 42.67,
-        "change_pct": -1.16,
-        "currency": "BRL",
-        "dividend_yield": 0.0859,
-        "pe_ratio": 3.8755674,
-        "sector": "Energy",
-        "market_cap": 583020904448,
-        "news": [
-          "Geospace: 3 Key Takeaways for Long-Term Investors",
-          "Constellation Oil Services Holding SA (FRA:QG21) (Q3 2026) Earnings Call Highlights: EBITDA ...",
-          "Cheniere Energy: 3 Key Takeaways for Long-Term Investors"
-        ],
-        "score": 65.0,
-        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.6% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"Geospace: 3 Key Takeaways for Long-Term Investors\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "stock"
-      },
-      "fiis": {
-        "ticker": "HGRE11.SA",
-        "name": "FII HGRE PAXCI",
-        "price": 111.02,
-        "change_pct": 0.23,
-        "currency": "BRL",
-        "dividend_yield": 0.0919,
-        "pe_ratio": 17.51104,
-        "sector": "Real Estate",
-        "market_cap": 1312008448,
-        "news": [],
-        "score": 50.0,
-        "reason": "O fundo imobiliário FII HGRE PAXCI (HGRE11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.2% ao ano) e o preço está em leve alta (0.2%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "fii"
-      }
-    }
-  },
-  {
     "date": "2026-11-23 10:02",
     "tips": {
       "crypto": null,
@@ -1829,6 +1771,64 @@
         "news": [],
         "score": 50.0,
         "reason": "O fundo imobiliário FII HGRE PAXCI  ER (HGRE11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.4% ao ano) e o preço está em leve alta (0.4%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "fii"
+      }
+    }
+  },
+  {
+    "date": "2026-12-09 13:59",
+    "tips": {
+      "crypto": {
+        "ticker": "BTC-USD",
+        "name": "Bitcoin USD",
+        "price": 49650.9,
+        "change_pct": 4.98,
+        "currency": "USD",
+        "dividend_yield": null,
+        "pe_ratio": null,
+        "sector": null,
+        "market_cap": 998765494272,
+        "news": [
+          "Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision",
+          "President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion",
+          "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K"
+        ],
+        "score": 55.0,
+        "reason": "Bitcoin USD (BTC-USD) está em alta de 5.0%. Foi a que teve melhor movimento entre as criptomoedas acompanhadas. Nas notícias recentes: \"Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+        "kind": "crypto"
+      },
+      "stocks": {
+        "ticker": "PETR4.SA",
+        "name": "PETROBRAS   PN      N2",
+        "price": 40.83,
+        "change_pct": 0.59,
+        "currency": "BRL",
+        "dividend_yield": 0.08689999999999999,
+        "pe_ratio": 3.708447,
+        "sector": "Energy",
+        "market_cap": 557880180736,
+        "news": [
+          "BP Secures New Venezuela License: Here's How It Fuels Upstream Growth",
+          "Petrobras Eyes Better Buzios Output With New Seismic Contract",
+          "Petrobras: 3 Key Takeaways for Long-Term Investors"
+        ],
+        "score": 70.0,
+        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.7% ao ano) e o preço está em leve alta (0.6%). Nas notícias recentes: \"BP Secures New Venezuela License: Here's How It Fuels Upstream Growth\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "stock"
+      },
+      "fiis": {
+        "ticker": "XPLG11.SA",
+        "name": "FII XP LOG  CI  ER",
+        "price": 88.46,
+        "change_pct": 0.27,
+        "currency": "BRL",
+        "dividend_yield": 0.111,
+        "pe_ratio": 17.551588,
+        "sector": "Real Estate",
+        "market_cap": 3539787776,
+        "news": [],
+        "score": 50.0,
+        "reason": "O fundo imobiliário FII XP LOG  CI  ER (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.1% ao ano) e o preço está em leve alta (0.3%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
         "kind": "fii"
       }
     }
