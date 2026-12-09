@@ -1,45 +1,5 @@
 [
   {
-    "date": "2026-11-22 20:08",
-    "tips": {
-      "crypto": null,
-      "stocks": {
-        "ticker": "PETR4.SA",
-        "name": "PETROBRAS   PN      N2",
-        "price": 42.67,
-        "change_pct": -1.16,
-        "currency": "BRL",
-        "dividend_yield": 0.0859,
-        "pe_ratio": 3.8755674,
-        "sector": "Energy",
-        "market_cap": 583020904448,
-        "news": [
-          "Geospace: 3 Key Takeaways for Long-Term Investors",
-          "Constellation Oil Services Holding SA (FRA:QG21) (Q3 2026) Earnings Call Highlights: EBITDA ...",
-          "Cheniere Energy: 3 Key Takeaways for Long-Term Investors"
-        ],
-        "score": 65.0,
-        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.6% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"Geospace: 3 Key Takeaways for Long-Term Investors\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "stock"
-      },
-      "fiis": {
-        "ticker": "HGRE11.SA",
-        "name": "FII HGRE PAXCI",
-        "price": 111.02,
-        "change_pct": 0.23,
-        "currency": "BRL",
-        "dividend_yield": 0.0919,
-        "pe_ratio": 17.51104,
-        "sector": "Real Estate",
-        "market_cap": 1312008448,
-        "news": [],
-        "score": 50.0,
-        "reason": "O fundo imobiliário FII HGRE PAXCI (HGRE11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.2% ao ano) e o preço está em leve alta (0.2%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "fii"
-      }
-    }
-  },
-  {
     "date": "2026-11-23 01:16",
     "tips": {
       "crypto": {
@@ -1829,6 +1789,46 @@
         "news": [],
         "score": 50.0,
         "reason": "O fundo imobiliário FII XP LOG  CI  ER (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.1% ao ano) e o preço está em leve alta (0.2%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "fii"
+      }
+    }
+  },
+  {
+    "date": "2026-12-09 01:33",
+    "tips": {
+      "crypto": null,
+      "stocks": {
+        "ticker": "PETR4.SA",
+        "name": "PETROBRAS   PN      N2",
+        "price": 40.59,
+        "change_pct": -0.93,
+        "currency": "BRL",
+        "dividend_yield": 0.08689999999999999,
+        "pe_ratio": 3.617647,
+        "sector": "Energy",
+        "market_cap": 554600890368,
+        "news": [
+          "BP Secures New Venezuela License: Here's How It Fuels Upstream Growth",
+          "Petrobras Eyes Better Buzios Output With New Seismic Contract",
+          "Petrobras: 3 Key Takeaways for Long-Term Investors"
+        ],
+        "score": 65.0,
+        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.7% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"BP Secures New Venezuela License: Here's How It Fuels Upstream Growth\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "stock"
+      },
+      "fiis": {
+        "ticker": "HGRE11.SA",
+        "name": "FII HGRE PAXCI  ER",
+        "price": 109.31,
+        "change_pct": 0.41,
+        "currency": "BRL",
+        "dividend_yield": 0.09369999999999999,
+        "pe_ratio": 17.241323,
+        "sector": "Real Estate",
+        "market_cap": 1291800064,
+        "news": [],
+        "score": 50.0,
+        "reason": "O fundo imobiliário FII HGRE PAXCI  ER (HGRE11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.4% ao ano) e o preço está em leve alta (0.4%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
         "kind": "fii"
       }
     }

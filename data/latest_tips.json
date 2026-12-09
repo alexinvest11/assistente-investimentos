@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-08T15:03:18.311616",
+  "updated_at": "2026-12-09T01:33:07.482602",
   "tips": {
     "crypto": null,
     "stocks": {
       "ticker": "PETR4.SA",
       "name": "PETROBRAS   PN      N2",
-      "price": 40.92,
-      "change_pct": -0.12,
+      "price": 40.59,
+      "change_pct": -0.93,
       "currency": "BRL",
       "dividend_yield": 0.08689999999999999,
-      "pe_ratio": 3.6470585,
+      "pe_ratio": 3.617647,
       "sector": "Energy",
-      "market_cap": 559109832704,
+      "market_cap": 554600890368,
       "news": [
         "BP Secures New Venezuela License: Here's How It Fuels Upstream Growth",
         "Petrobras Eyes Better Buzios Output With New Seismic Contract",
@@ -22,18 +22,18 @@
       "kind": "stock"
     },
     "fiis": {
-      "ticker": "XPLG11.SA",
-      "name": "FII XP LOG  CI  ER",
-      "price": 88.87,
-      "change_pct": 0.25,
+      "ticker": "HGRE11.SA",
+      "name": "FII HGRE PAXCI  ER",
+      "price": 109.31,
+      "change_pct": 0.41,
       "currency": "BRL",
-      "dividend_yield": 0.111,
-      "pe_ratio": 17.563242,
+      "dividend_yield": 0.09369999999999999,
+      "pe_ratio": 17.241323,
       "sector": "Real Estate",
-      "market_cap": 3556194304,
+      "market_cap": 1291800064,
       "news": [],
       "score": 50.0,
-      "reason": "O fundo imobiliário FII XP LOG  CI  ER (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.1% ao ano) e o preço está em leve alta (0.2%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "reason": "O fundo imobiliário FII HGRE PAXCI  ER (HGRE11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.4% ao ano) e o preço está em leve alta (0.4%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "fii"
     }
   }
