@@ -1,45 +1,5 @@
 [
   {
-    "date": "2026-11-23 22:20",
-    "tips": {
-      "crypto": null,
-      "stocks": {
-        "ticker": "PETR4.SA",
-        "name": "PETROBRAS   PN      N2",
-        "price": 41.3,
-        "change_pct": -3.21,
-        "currency": "BRL",
-        "dividend_yield": 0.0859,
-        "pe_ratio": 3.751135,
-        "sector": "Energy",
-        "market_cap": 564301987840,
-        "news": [
-          "Prosafe SE (PRSEF) Q3 2026 Earnings Call Highlights: Steady EBITDA, Strong Vessel Uptime and ...",
-          "UGP Drops 34.1% in a Month: Is the Sell-Off an Opportunity?",
-          "Is UGP Worth Buying as Low Valuation Meets Uneven Cash Flows?"
-        ],
-        "score": 60.0,
-        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.6% ao ano). Nas notícias recentes: \"Prosafe SE (PRSEF) Q3 2026 Earnings Call Highlights: Steady EBITDA, Strong Vessel Uptime and ...\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "stock"
-      },
-      "fiis": {
-        "ticker": "XPML11.SA",
-        "name": "FII XP MALLSCI  ER",
-        "price": 83.0,
-        "change_pct": 1.23,
-        "currency": "BRL",
-        "dividend_yield": 0.11710000000000001,
-        "pe_ratio": 10.048426,
-        "sector": "Real Estate",
-        "market_cap": 5337568768,
-        "news": [],
-        "score": 50.0,
-        "reason": "O fundo imobiliário FII XP MALLSCI  ER (XPML11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.7% ao ano) e o preço está em leve alta (1.2%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "fii"
-      }
-    }
-  },
-  {
     "date": "2026-11-24 06:37",
     "tips": {
       "crypto": {
@@ -1847,6 +1807,46 @@
         "news": [],
         "score": 50.0,
         "reason": "O fundo imobiliário FII HGRE PAXCI  ER (HGRE11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.4% ao ano) e o preço está em leve alta (0.4%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "fii"
+      }
+    }
+  },
+  {
+    "date": "2026-12-10 20:28",
+    "tips": {
+      "crypto": null,
+      "stocks": {
+        "ticker": "PETR4.SA",
+        "name": "PETROBRAS   PN      N2",
+        "price": 41.5,
+        "change_pct": 0.78,
+        "currency": "BRL",
+        "dividend_yield": 0.09029999999999999,
+        "pe_ratio": 3.6987522,
+        "sector": "Energy",
+        "market_cap": 567034642432,
+        "news": [
+          "SLB, Petrobras deploy subsea Electris HFR valve in Búzios field",
+          "SLB Brings Electric Reservoir Control to Brazil’s Most Prolific Oilfield",
+          "Petrobras Seals $427 Million Contract With Seagems in Brazil"
+        ],
+        "score": 70.0,
+        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.0% ao ano) e o preço está em leve alta (0.8%). Nas notícias recentes: \"SLB, Petrobras deploy subsea Electris HFR valve in Búzios field\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "stock"
+      },
+      "fiis": {
+        "ticker": "KNRI11.SA",
+        "name": "FII KINEA   CI  ER",
+        "price": 147.18,
+        "change_pct": 0.05,
+        "currency": "BRL",
+        "dividend_yield": 0.08900000000000001,
+        "pe_ratio": 9.987106,
+        "sector": "Real Estate",
+        "market_cap": 4151071488,
+        "news": [],
+        "score": 50.0,
+        "reason": "O fundo imobiliário FII KINEA   CI  ER (KNRI11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 8.9% ao ano) e o preço está em leve alta (0.1%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
         "kind": "fii"
       }
     }

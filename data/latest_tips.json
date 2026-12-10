@@ -1,57 +1,39 @@
 {
-  "updated_at": "2026-12-10T04:55:23.105540",
+  "updated_at": "2026-12-10T20:28:42.157735",
   "tips": {
-    "crypto": {
-      "ticker": "BTC-USD",
-      "name": "Bitcoin USD",
-      "price": 48928.07,
-      "change_pct": 3.45,
-      "currency": "USD",
-      "dividend_yield": null,
-      "pe_ratio": null,
-      "sector": null,
-      "market_cap": 984356290560,
-      "news": [
-        "Google's new quantum research looks very bad for bitcoin. Here's why.",
-        "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027",
-        "Filing shows GameStop sold all of its bitcoin as of Oct. 31"
-      ],
-      "score": 55.0,
-      "reason": "Bitcoin USD (BTC-USD) está em alta de 3.5%. Foi a que teve melhor movimento entre as criptomoedas acompanhadas. Nas notícias recentes: \"Google's new quantum research looks very bad for bitcoin. Here's why.\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
-      "kind": "crypto"
-    },
+    "crypto": null,
     "stocks": {
       "ticker": "PETR4.SA",
       "name": "PETROBRAS   PN      N2",
-      "price": 40.59,
-      "change_pct": -0.93,
+      "price": 41.5,
+      "change_pct": 0.78,
       "currency": "BRL",
-      "dividend_yield": 0.08689999999999999,
-      "pe_ratio": 3.740236,
+      "dividend_yield": 0.09029999999999999,
+      "pe_ratio": 3.6987522,
       "sector": "Energy",
-      "market_cap": 562662342656,
+      "market_cap": 567034642432,
       "news": [
+        "SLB, Petrobras deploy subsea Electris HFR valve in Búzios field",
         "SLB Brings Electric Reservoir Control to Brazil’s Most Prolific Oilfield",
-        "Petrobras Seals $427 Million Contract With Seagems in Brazil",
-        "BP Secures New Venezuela License: Here's How It Fuels Upstream Growth"
+        "Petrobras Seals $427 Million Contract With Seagems in Brazil"
       ],
-      "score": 65.0,
-      "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.7% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"SLB Brings Electric Reservoir Control to Brazil’s Most Prolific Oilfield\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "score": 70.0,
+      "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.0% ao ano) e o preço está em leve alta (0.8%). Nas notícias recentes: \"SLB, Petrobras deploy subsea Electris HFR valve in Búzios field\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "stock"
     },
     "fiis": {
-      "ticker": "HGRE11.SA",
-      "name": "FII HGRE PAXCI  ER",
-      "price": 109.31,
-      "change_pct": 0.41,
+      "ticker": "KNRI11.SA",
+      "name": "FII KINEA   CI  ER",
+      "price": 147.18,
+      "change_pct": 0.05,
       "currency": "BRL",
-      "dividend_yield": 0.09369999999999999,
-      "pe_ratio": 17.27918,
+      "dividend_yield": 0.08900000000000001,
+      "pe_ratio": 9.987106,
       "sector": "Real Estate",
-      "market_cap": 1294636416,
+      "market_cap": 4151071488,
       "news": [],
       "score": 50.0,
-      "reason": "O fundo imobiliário FII HGRE PAXCI  ER (HGRE11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.4% ao ano) e o preço está em leve alta (0.4%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "reason": "O fundo imobiliário FII KINEA   CI  ER (KNRI11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 8.9% ao ano) e o preço está em leve alta (0.1%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "fii"
     }
   }
