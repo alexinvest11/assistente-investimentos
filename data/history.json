@@ -1,45 +1,5 @@
 [
   {
-    "date": "2026-11-23 10:02",
-    "tips": {
-      "crypto": null,
-      "stocks": {
-        "ticker": "PETR4.SA",
-        "name": "PETROBRAS   PN      N2",
-        "price": 42.67,
-        "change_pct": -1.16,
-        "currency": "BRL",
-        "dividend_yield": 0.0859,
-        "pe_ratio": 3.8755674,
-        "sector": "Energy",
-        "market_cap": 583020904448,
-        "news": [
-          "Geospace: 3 Key Takeaways for Long-Term Investors",
-          "Constellation Oil Services Holding SA (FRA:QG21) (Q3 2026) Earnings Call Highlights: EBITDA ...",
-          "Cheniere Energy: 3 Key Takeaways for Long-Term Investors"
-        ],
-        "score": 65.0,
-        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.6% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"Geospace: 3 Key Takeaways for Long-Term Investors\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "stock"
-      },
-      "fiis": {
-        "ticker": "HGRE11.SA",
-        "name": "FII HGRE PAXCI",
-        "price": 111.02,
-        "change_pct": 0.23,
-        "currency": "BRL",
-        "dividend_yield": 0.0919,
-        "pe_ratio": 17.51104,
-        "sector": "Real Estate",
-        "market_cap": 1312008448,
-        "news": [],
-        "score": 50.0,
-        "reason": "O fundo imobiliário FII HGRE PAXCI (HGRE11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.2% ao ano) e o preço está em leve alta (0.2%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "fii"
-      }
-    }
-  },
-  {
     "date": "2026-11-23 22:20",
     "tips": {
       "crypto": null,
@@ -1829,6 +1789,64 @@
         "news": [],
         "score": 50.0,
         "reason": "O fundo imobiliário FII XP LOG  CI  ER (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.1% ao ano) e o preço está em leve alta (0.3%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "fii"
+      }
+    }
+  },
+  {
+    "date": "2026-12-10 04:55",
+    "tips": {
+      "crypto": {
+        "ticker": "BTC-USD",
+        "name": "Bitcoin USD",
+        "price": 48928.07,
+        "change_pct": 3.45,
+        "currency": "USD",
+        "dividend_yield": null,
+        "pe_ratio": null,
+        "sector": null,
+        "market_cap": 984356290560,
+        "news": [
+          "Google's new quantum research looks very bad for bitcoin. Here's why.",
+          "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027",
+          "Filing shows GameStop sold all of its bitcoin as of Oct. 31"
+        ],
+        "score": 55.0,
+        "reason": "Bitcoin USD (BTC-USD) está em alta de 3.5%. Foi a que teve melhor movimento entre as criptomoedas acompanhadas. Nas notícias recentes: \"Google's new quantum research looks very bad for bitcoin. Here's why.\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+        "kind": "crypto"
+      },
+      "stocks": {
+        "ticker": "PETR4.SA",
+        "name": "PETROBRAS   PN      N2",
+        "price": 40.59,
+        "change_pct": -0.93,
+        "currency": "BRL",
+        "dividend_yield": 0.08689999999999999,
+        "pe_ratio": 3.740236,
+        "sector": "Energy",
+        "market_cap": 562662342656,
+        "news": [
+          "SLB Brings Electric Reservoir Control to Brazil’s Most Prolific Oilfield",
+          "Petrobras Seals $427 Million Contract With Seagems in Brazil",
+          "BP Secures New Venezuela License: Here's How It Fuels Upstream Growth"
+        ],
+        "score": 65.0,
+        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.7% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"SLB Brings Electric Reservoir Control to Brazil’s Most Prolific Oilfield\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "stock"
+      },
+      "fiis": {
+        "ticker": "HGRE11.SA",
+        "name": "FII HGRE PAXCI  ER",
+        "price": 109.31,
+        "change_pct": 0.41,
+        "currency": "BRL",
+        "dividend_yield": 0.09369999999999999,
+        "pe_ratio": 17.27918,
+        "sector": "Real Estate",
+        "market_cap": 1294636416,
+        "news": [],
+        "score": 50.0,
+        "reason": "O fundo imobiliário FII HGRE PAXCI  ER (HGRE11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.4% ao ano) e o preço está em leve alta (0.4%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
         "kind": "fii"
       }
     }
