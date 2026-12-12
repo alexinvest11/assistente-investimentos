@@ -1,39 +1,57 @@
 {
-  "updated_at": "2026-12-11T10:44:29.247697",
+  "updated_at": "2026-12-12T03:53:39.681978",
   "tips": {
-    "crypto": null,
+    "crypto": {
+      "ticker": "BTC-USD",
+      "name": "Bitcoin USD",
+      "price": 47429.73,
+      "change_pct": 1.18,
+      "currency": "USD",
+      "dividend_yield": null,
+      "pe_ratio": null,
+      "sector": null,
+      "market_cap": 953950142464,
+      "news": [
+        "Bitcoin is flashing historic stress signals: What to know",
+        "Bitcoin flashes historic bottom signals",
+        "Bitcoin developer sets March deadline for 2011 coins if quantum fix stalls"
+      ],
+      "score": 40.0,
+      "reason": "Bitcoin USD (BTC-USD) teve variação de 1.2%. Foi destacada entre as principais criptomoedas do momento. Nas notícias recentes: \"Bitcoin is flashing historic stress signals: What to know\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+      "kind": "crypto"
+    },
     "stocks": {
       "ticker": "PETR4.SA",
       "name": "PETROBRAS   PN      N2",
-      "price": 41.42,
-      "change_pct": 0.58,
+      "price": NaN,
+      "change_pct": NaN,
       "currency": "BRL",
       "dividend_yield": 0.0885,
-      "pe_ratio": 3.7620342,
+      "pe_ratio": 3.5463457,
       "sector": "Energy",
-      "market_cap": 565941567488,
+      "market_cap": 543670108160,
       "news": [
+        "Petrobras Strengthens Offshore Support With New DOF Contracts",
         "New Strong Buy Stocks for December 11th",
-        "Best Growth Stocks to Buy for December 11th",
-        "Best Value Stocks to Buy for December 11th"
+        "Best Growth Stocks to Buy for December 11th"
       ],
-      "score": 70.0,
-      "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.8% ao ano) e o preço está em leve alta (0.6%). Nas notícias recentes: \"New Strong Buy Stocks for December 11th\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "score": 60.0,
+      "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.8% ao ano). Nas notícias recentes: \"Petrobras Strengthens Offshore Support With New DOF Contracts\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "stock"
     },
     "fiis": {
       "ticker": "HGLG11.SA",
       "name": "FII HGLG PAXCI  ER",
-      "price": 140.45,
-      "change_pct": -0.93,
+      "price": NaN,
+      "change_pct": NaN,
       "currency": "BRL",
       "dividend_yield": 0.1,
-      "pe_ratio": 9.63967,
+      "pe_ratio": 9.591627,
       "sector": "Real Estate",
-      "market_cap": 5955717120,
+      "market_cap": 5926033920,
       "news": [],
-      "score": 45.0,
-      "reason": "O fundo imobiliário FII HGLG PAXCI  ER (HGLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 10.0% ao ano) e o preço está relativamente estável. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "score": 40.0,
+      "reason": "O fundo imobiliário FII HGLG PAXCI  ER (HGLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 10.0% ao ano). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "fii"
     }
   }
