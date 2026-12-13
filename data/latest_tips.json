@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-12T19:09:02.207552",
+  "updated_at": "2026-12-13T08:19:32.072232",
   "tips": {
     "crypto": {
-      "ticker": "BTC-USD",
-      "name": "Bitcoin USD",
-      "price": 47694.29,
-      "change_pct": 1.63,
+      "ticker": "ETH-USD",
+      "name": "Ethereum USD",
+      "price": 1487.91,
+      "change_pct": 2.07,
       "currency": "USD",
       "dividend_yield": null,
       "pe_ratio": null,
       "sector": null,
-      "market_cap": 959452807168,
+      "market_cap": 182014492672,
       "news": [
-        "Bitcoin in the AI age: How real is the attack vector?",
         "XRP’s Support at $0.73: What Could Break It and What Is Sustaining It?",
-        "How AI Labs Like Anthropic and OpenAI May Have Moved Up Bitcoin’s Q-Day"
+        "What Happened to XRP? How It Went From $3.65 to 78 Cents",
+        "Bill Gates Says AI Can Break Bitcoin’s Encryption. Is He Right?"
       ],
-      "score": 40.0,
-      "reason": "Bitcoin USD (BTC-USD) teve variação de 1.6%. Foi destacada entre as principais criptomoedas do momento. Nas notícias recentes: \"Bitcoin in the AI age: How real is the attack vector?\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+      "score": 50.0,
+      "reason": "Ethereum USD (ETH-USD) está em alta de 2.1%. Foi a que teve melhor movimento entre as criptomoedas acompanhadas. Nas notícias recentes: \"XRP’s Support at $0.73: What Could Break It and What Is Sustaining It?\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
       "kind": "crypto"
     },
     "stocks": {
