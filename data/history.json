@@ -1,45 +1,5 @@
 [
   {
-    "date": "2026-11-25 20:54",
-    "tips": {
-      "crypto": null,
-      "stocks": {
-        "ticker": "PETR4.SA",
-        "name": "PETROBRAS   PN      N2",
-        "price": 41.17,
-        "change_pct": 1.53,
-        "currency": "BRL",
-        "dividend_yield": 0.0904,
-        "pe_ratio": 3.6702316,
-        "sector": "Energy",
-        "market_cap": 562662342656,
-        "news": [
-          "Petrobras Eyes Corn Ethanol Expansion: Can It Unlock New Value?",
-          "Petrobras Unveils $122 Billion Plan, Sees Potential for $10 Billion More in Dividends",
-          "Brazil's Petrobras sets $122bn five-year plan, over 70% for oil and gas"
-        ],
-        "score": 70.0,
-        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.0% ao ano) e o preço está em leve alta (1.5%). Nas notícias recentes: \"Petrobras Eyes Corn Ethanol Expansion: Can It Unlock New Value?\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "stock"
-      },
-      "fiis": {
-        "ticker": "XPLG11.SA",
-        "name": "FII XP LOG  CI",
-        "price": 89.19,
-        "change_pct": 2.99,
-        "currency": "BRL",
-        "dividend_yield": 0.11359999999999999,
-        "pe_ratio": 17.626482,
-        "sector": "Real Estate",
-        "market_cap": 3568999424,
-        "news": [],
-        "score": 60.0,
-        "reason": "O fundo imobiliário FII XP LOG  CI (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.4% ao ano) e o preço subiu 3.0% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "fii"
-      }
-    }
-  },
-  {
     "date": "2026-11-26 03:20",
     "tips": {
       "crypto": {
@@ -1883,6 +1843,46 @@
         "news": [],
         "score": 50.0,
         "reason": "O fundo imobiliário FII XP LOG  CI  ER (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.1% ao ano) e o preço está em leve alta (1.4%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "fii"
+      }
+    }
+  },
+  {
+    "date": "2026-12-14 00:21",
+    "tips": {
+      "crypto": null,
+      "stocks": {
+        "ticker": "RENT3.SA",
+        "name": "LOCALIZA    ON      NM",
+        "price": 27.61,
+        "change_pct": 1.66,
+        "currency": "BRL",
+        "dividend_yield": 0.0806,
+        "pe_ratio": 7.0254455,
+        "sector": "Industrials",
+        "market_cap": 30503483392,
+        "news": [
+          "Forward Air (FWRD) Q3 Earnings Top Estimates",
+          "Localiza Rent A Car SA - Sponsored ADR (LZRFY) Earnings Expected to Grow: Should You Buy?",
+          "Localiza Rent A Car SA - Sponsored ADR (LZRFY) Surges 6.8%: Is This an Indication of Further Gains?"
+        ],
+        "score": 65.0,
+        "reason": "A ação LOCALIZA    ON      NM (RENT3.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.1% ao ano) e o preço está em leve alta (1.7%). Nas notícias recentes: \"Forward Air (FWRD) Q3 Earnings Top Estimates\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "stock"
+      },
+      "fiis": {
+        "ticker": "XPLG11.SA",
+        "name": "FII XP LOG  CI",
+        "price": 88.99,
+        "change_pct": 1.4,
+        "currency": "BRL",
+        "dividend_yield": 0.1106,
+        "pe_ratio": 17.586956,
+        "sector": "Real Estate",
+        "market_cap": 3560996096,
+        "news": [],
+        "score": 50.0,
+        "reason": "O fundo imobiliário FII XP LOG  CI (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.1% ao ano) e o preço está em leve alta (1.4%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
         "kind": "fii"
       }
     }

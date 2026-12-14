@@ -1,25 +1,7 @@
 {
-  "updated_at": "2026-12-13T08:19:32.072232",
+  "updated_at": "2026-12-14T00:21:41.576647",
   "tips": {
-    "crypto": {
-      "ticker": "ETH-USD",
-      "name": "Ethereum USD",
-      "price": 1487.91,
-      "change_pct": 2.07,
-      "currency": "USD",
-      "dividend_yield": null,
-      "pe_ratio": null,
-      "sector": null,
-      "market_cap": 182014492672,
-      "news": [
-        "XRP’s Support at $0.73: What Could Break It and What Is Sustaining It?",
-        "What Happened to XRP? How It Went From $3.65 to 78 Cents",
-        "Bill Gates Says AI Can Break Bitcoin’s Encryption. Is He Right?"
-      ],
-      "score": 50.0,
-      "reason": "Ethereum USD (ETH-USD) está em alta de 2.1%. Foi a que teve melhor movimento entre as criptomoedas acompanhadas. Nas notícias recentes: \"XRP’s Support at $0.73: What Could Break It and What Is Sustaining It?\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
-      "kind": "crypto"
-    },
+    "crypto": null,
     "stocks": {
       "ticker": "RENT3.SA",
       "name": "LOCALIZA    ON      NM",
@@ -41,7 +23,7 @@
     },
     "fiis": {
       "ticker": "XPLG11.SA",
-      "name": "FII XP LOG  CI  ER",
+      "name": "FII XP LOG  CI",
       "price": 88.99,
       "change_pct": 1.4,
       "currency": "BRL",
@@ -51,7 +33,7 @@
       "market_cap": 3560996096,
       "news": [],
       "score": 50.0,
-      "reason": "O fundo imobiliário FII XP LOG  CI  ER (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.1% ao ano) e o preço está em leve alta (1.4%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "reason": "O fundo imobiliário FII XP LOG  CI (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.1% ao ano) e o preço está em leve alta (1.4%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "fii"
     }
   }
