@@ -1,39 +1,39 @@
 {
-  "updated_at": "2026-12-14T15:05:04.807224",
+  "updated_at": "2026-12-15T12:21:16.113201",
   "tips": {
     "crypto": null,
     "stocks": {
       "ticker": "PETR4.SA",
       "name": "PETROBRAS   PN  ED  N2",
-      "price": 40.11,
-      "change_pct": 0.8,
+      "price": 39.55,
+      "change_pct": -0.6,
       "currency": "BRL",
-      "dividend_yield": 0.09210000000000002,
-      "pe_ratio": 3.6430519,
+      "dividend_yield": 0.09269999999999999,
+      "pe_ratio": 3.5921888,
       "sector": "Energy",
-      "market_cap": 548042440704,
+      "market_cap": 540390850560,
       "news": [
-        "SLB & Petrobras Bring Electric Well Control to Brazil's Buzios Field",
-        "Brazil’s Petrobras, SLB deploy first subsea electric well control system at Buzios field",
-        "Petrobras (BOVESPA:PETR4) Stock Fair Value Edges Lower As Analysts Weigh Higher Capex"
+        "Petrobras restarts Albacora production in Brazil’s Campos Basin",
+        "Weatherford (WFRD) Stock Looks Reasonable On Its InflowControl Deal",
+        "Petrobras Revives Albacora to Boost Brazil’s Offshore Oil Output"
       ],
-      "score": 70.0,
-      "reason": "A ação PETROBRAS   PN  ED  N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.2% ao ano) e o preço está em leve alta (0.8%). Nas notícias recentes: \"SLB & Petrobras Bring Electric Well Control to Brazil's Buzios Field\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "score": 65.0,
+      "reason": "A ação PETROBRAS   PN  ED  N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.3% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"Petrobras restarts Albacora production in Brazil’s Campos Basin\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "stock"
     },
     "fiis": {
       "ticker": "HGLG11.SA",
       "name": "FII HGLG PAXCI",
-      "price": 140.29,
-      "change_pct": 0.39,
+      "price": 141.86,
+      "change_pct": 1.51,
       "currency": "BRL",
-      "dividend_yield": 0.1005,
-      "pe_ratio": 9.628689,
+      "dividend_yield": 0.099,
+      "pe_ratio": 9.736445,
       "sector": "Real Estate",
-      "market_cap": 5948932096,
+      "market_cap": 6015507456,
       "news": [],
       "score": 50.0,
-      "reason": "O fundo imobiliário FII HGLG PAXCI (HGLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 10.1% ao ano) e o preço está em leve alta (0.4%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "reason": "O fundo imobiliário FII HGLG PAXCI (HGLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.9% ao ano) e o preço está em leve alta (1.5%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "fii"
     }
   }
