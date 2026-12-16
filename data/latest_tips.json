@@ -1,24 +1,42 @@
 {
-  "updated_at": "2026-12-15T12:21:16.113201",
+  "updated_at": "2026-12-16T06:14:52.561965",
   "tips": {
-    "crypto": null,
+    "crypto": {
+      "ticker": "ETH-USD",
+      "name": "Ethereum USD",
+      "price": 1402.21,
+      "change_pct": 1.36,
+      "currency": "USD",
+      "dividend_yield": null,
+      "pe_ratio": null,
+      "sector": null,
+      "market_cap": 171664998400,
+      "news": [
+        "Ethereum Stakers Face a 26-Day Exit Wait, and the Fix Won't Arrive in Time",
+        "Prediction: What Could $10,000 in XRP Be Worth by 2030?",
+        "Is Bitcoin Really Worth Less Than $1,000? Claude Responds to Michael Burry’s BTC Valuation Criticism"
+      ],
+      "score": 35.0,
+      "reason": "Ethereum USD (ETH-USD) teve variação de 1.4%. Foi destacada entre as principais criptomoedas do momento. Nas notícias recentes: \"Ethereum Stakers Face a 26-Day Exit Wait, and the Fix Won't Arrive in Time\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+      "kind": "crypto"
+    },
     "stocks": {
       "ticker": "PETR4.SA",
       "name": "PETROBRAS   PN  ED  N2",
       "price": 39.55,
       "change_pct": -0.6,
       "currency": "BRL",
-      "dividend_yield": 0.09269999999999999,
-      "pe_ratio": 3.5921888,
+      "dividend_yield": 0.09390000000000001,
+      "pe_ratio": 3.479501,
       "sector": "Energy",
-      "market_cap": 540390850560,
+      "market_cap": 533422505984,
       "news": [
+        "Petrobras Revives Albacora to Unlock More Oil From Mature Assets",
         "Petrobras restarts Albacora production in Brazil’s Campos Basin",
-        "Weatherford (WFRD) Stock Looks Reasonable On Its InflowControl Deal",
-        "Petrobras Revives Albacora to Boost Brazil’s Offshore Oil Output"
+        "Weatherford (WFRD) Stock Looks Reasonable On Its InflowControl Deal"
       ],
       "score": 65.0,
-      "reason": "A ação PETROBRAS   PN  ED  N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.3% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"Petrobras restarts Albacora production in Brazil’s Campos Basin\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "reason": "A ação PETROBRAS   PN  ED  N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.4% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"Petrobras Revives Albacora to Unlock More Oil From Mature Assets\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "stock"
     },
     "fiis": {
@@ -27,13 +45,13 @@
       "price": 141.86,
       "change_pct": 1.51,
       "currency": "BRL",
-      "dividend_yield": 0.099,
-      "pe_ratio": 9.736445,
+      "dividend_yield": 0.0984,
+      "pe_ratio": 9.794098,
       "sector": "Real Estate",
-      "market_cap": 6015507456,
+      "market_cap": 6051127296,
       "news": [],
       "score": 50.0,
-      "reason": "O fundo imobiliário FII HGLG PAXCI (HGLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.9% ao ano) e o preço está em leve alta (1.5%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "reason": "O fundo imobiliário FII HGLG PAXCI (HGLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.8% ao ano) e o preço está em leve alta (1.5%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "fii"
     }
   }
