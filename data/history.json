@@ -1,45 +1,5 @@
 [
   {
-    "date": "2026-11-27 23:06",
-    "tips": {
-      "crypto": null,
-      "stocks": {
-        "ticker": "RENT3.SA",
-        "name": "LOCALIZA    ON      NM",
-        "price": 34.65,
-        "change_pct": 2.61,
-        "currency": "BRL",
-        "dividend_yield": 0.0659,
-        "pe_ratio": 8.816794,
-        "sector": "Industrials",
-        "market_cap": 38281265152,
-        "news": [
-          "Forward Air (FWRD) Q3 Earnings Top Estimates",
-          "Localiza Rent A Car SA - Sponsored ADR (LZRFY) Earnings Expected to Grow: Should You Buy?",
-          "Localiza Rent A Car SA - Sponsored ADR (LZRFY) Surges 6.8%: Is This an Indication of Further Gains?"
-        ],
-        "score": 65.0,
-        "reason": "A ação LOCALIZA    ON      NM (RENT3.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 6.6% ao ano) e o preço subiu 2.6% recentemente. Nas notícias recentes: \"Forward Air (FWRD) Q3 Earnings Top Estimates\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "stock"
-      },
-      "fiis": {
-        "ticker": "MXRF11.SA",
-        "name": "FII MAXI RENCI",
-        "price": 8.96,
-        "change_pct": 3.11,
-        "currency": "BRL",
-        "dividend_yield": 0.13119999999999998,
-        "pe_ratio": 12.8,
-        "sector": "Real Estate",
-        "market_cap": 4127223552,
-        "news": [],
-        "score": 60.0,
-        "reason": "O fundo imobiliário FII MAXI RENCI (MXRF11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 13.1% ao ano) e o preço subiu 3.1% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "fii"
-      }
-    }
-  },
-  {
     "date": "2026-11-28 05:40",
     "tips": {
       "crypto": null,
@@ -1865,6 +1825,64 @@
         "news": [],
         "score": 50.0,
         "reason": "O fundo imobiliário FII KINEA   CI (KNRI11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.0% ao ano) e o preço está em leve alta (0.9%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "fii"
+      }
+    }
+  },
+  {
+    "date": "2026-12-17 04:01",
+    "tips": {
+      "crypto": {
+        "ticker": "BTC-USD",
+        "name": "Bitcoin USD",
+        "price": 45052.28,
+        "change_pct": 1.85,
+        "currency": "USD",
+        "dividend_yield": null,
+        "pe_ratio": null,
+        "sector": null,
+        "market_cap": 906169417728,
+        "news": [
+          "Bitcoin's pain gauge revisits an old extreme",
+          "Bitcoin hovers above $42,000 as Fed rate hikes and AI jitters hit crypto",
+          "Coinbase gives Wall St. the crypto treatment, Bank of England puts stablecoins on a leash"
+        ],
+        "score": 40.0,
+        "reason": "Bitcoin USD (BTC-USD) teve variação de 1.9%. Foi destacada entre as principais criptomoedas do momento. Nas notícias recentes: \"Bitcoin's pain gauge revisits an old extreme\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+        "kind": "crypto"
+      },
+      "stocks": {
+        "ticker": "PETR4.SA",
+        "name": "PETROBRAS   PN  ED  N2",
+        "price": 39.04,
+        "change_pct": -1.29,
+        "currency": "BRL",
+        "dividend_yield": 0.0942,
+        "pe_ratio": 3.4679143,
+        "sector": "Energy",
+        "market_cap": 531646251008,
+        "news": [
+          "What Is SLB (SLB) Signaling With Its New Ultra Deepwater Subsea System?",
+          "Petrobras Revives Albacora to Unlock More Oil From Mature Assets",
+          "Petrobras restarts Albacora production in Brazil’s Campos Basin"
+        ],
+        "score": 65.0,
+        "reason": "A ação PETROBRAS   PN  ED  N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.4% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"What Is SLB (SLB) Signaling With Its New Ultra Deepwater Subsea System?\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "stock"
+      },
+      "fiis": {
+        "ticker": "HGLG11.SA",
+        "name": "FII HGLG PAXCI",
+        "price": 142.7,
+        "change_pct": 0.59,
+        "currency": "BRL",
+        "dividend_yield": 0.09960000000000001,
+        "pe_ratio": 9.67742,
+        "sector": "Real Estate",
+        "market_cap": 5979039744,
+        "news": [],
+        "score": 50.0,
+        "reason": "O fundo imobiliário FII HGLG PAXCI (HGLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 10.0% ao ano) e o preço está em leve alta (0.6%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
         "kind": "fii"
       }
     }

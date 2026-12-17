@@ -1,39 +1,57 @@
 {
-  "updated_at": "2026-12-16T23:40:32.532784",
+  "updated_at": "2026-12-17T04:01:02.579180",
   "tips": {
-    "crypto": null,
-    "stocks": {
-      "ticker": "B3SA3.SA",
-      "name": "B3          ON      NM",
-      "price": 15.15,
-      "change_pct": 3.34,
-      "currency": "BRL",
-      "dividend_yield": 0.0513,
-      "pe_ratio": 14.027777,
-      "sector": "Financial Services",
-      "market_cap": 75352760320,
+    "crypto": {
+      "ticker": "BTC-USD",
+      "name": "Bitcoin USD",
+      "price": 45052.28,
+      "change_pct": 1.85,
+      "currency": "USD",
+      "dividend_yield": null,
+      "pe_ratio": null,
+      "sector": null,
+      "market_cap": 906169417728,
       "news": [
-        "B3 (BOVESPA:B3SA3) Stock Sees Fair Value Cut As Analysts Turn More Cautious",
-        "B3 SA - Brasil Bolsa Balcao (BOLSY) Q3 2026 Earnings Call Highlights: Revenue Up 11% as ...",
-        "B3 SA - Brasil Bolsa Balcao (BOLSY) Q4 2025 Earnings Call Highlights: Strong Revenue Growth and ..."
+        "Bitcoin's pain gauge revisits an old extreme",
+        "Bitcoin hovers above $42,000 as Fed rate hikes and AI jitters hit crypto",
+        "Coinbase gives Wall St. the crypto treatment, Bank of England puts stablecoins on a leash"
       ],
-      "score": 70.0,
-      "reason": "A ação B3          ON      NM (B3SA3.SA) foi destacada porque paga cerca de 5.1% ao ano em proventos e o preço subiu 3.3% recentemente. Nas notícias recentes: \"B3 (BOVESPA:B3SA3) Stock Sees Fair Value Cut As Analysts Turn More Cautious\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "score": 40.0,
+      "reason": "Bitcoin USD (BTC-USD) teve variação de 1.9%. Foi destacada entre as principais criptomoedas do momento. Nas notícias recentes: \"Bitcoin's pain gauge revisits an old extreme\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+      "kind": "crypto"
+    },
+    "stocks": {
+      "ticker": "PETR4.SA",
+      "name": "PETROBRAS   PN  ED  N2",
+      "price": 39.04,
+      "change_pct": -1.29,
+      "currency": "BRL",
+      "dividend_yield": 0.0942,
+      "pe_ratio": 3.4679143,
+      "sector": "Energy",
+      "market_cap": 531646251008,
+      "news": [
+        "What Is SLB (SLB) Signaling With Its New Ultra Deepwater Subsea System?",
+        "Petrobras Revives Albacora to Unlock More Oil From Mature Assets",
+        "Petrobras restarts Albacora production in Brazil’s Campos Basin"
+      ],
+      "score": 65.0,
+      "reason": "A ação PETROBRAS   PN  ED  N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.4% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"What Is SLB (SLB) Signaling With Its New Ultra Deepwater Subsea System?\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "stock"
     },
     "fiis": {
-      "ticker": "KNRI11.SA",
-      "name": "FII KINEA   CI",
-      "price": 147.39,
-      "change_pct": 0.91,
+      "ticker": "HGLG11.SA",
+      "name": "FII HGLG PAXCI",
+      "price": 142.7,
+      "change_pct": 0.59,
       "currency": "BRL",
-      "dividend_yield": 0.0904,
-      "pe_ratio": 10.001357,
+      "dividend_yield": 0.09960000000000001,
+      "pe_ratio": 9.67742,
       "sector": "Real Estate",
-      "market_cap": 4156994560,
+      "market_cap": 5979039744,
       "news": [],
       "score": 50.0,
-      "reason": "O fundo imobiliário FII KINEA   CI (KNRI11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.0% ao ano) e o preço está em leve alta (0.9%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "reason": "O fundo imobiliário FII HGLG PAXCI (HGLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 10.0% ao ano) e o preço está em leve alta (0.6%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "fii"
     }
   }
