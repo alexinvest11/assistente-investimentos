@@ -1,45 +1,5 @@
 [
   {
-    "date": "2026-11-30 10:50",
-    "tips": {
-      "crypto": null,
-      "stocks": {
-        "ticker": "RENT3.SA",
-        "name": "LOCALIZA    ON      NM",
-        "price": 34.65,
-        "change_pct": 2.61,
-        "currency": "BRL",
-        "dividend_yield": 0.0643,
-        "pe_ratio": 8.816794,
-        "sector": "Industrials",
-        "market_cap": 38281265152,
-        "news": [
-          "Forward Air (FWRD) Q3 Earnings Top Estimates",
-          "Localiza Rent A Car SA - Sponsored ADR (LZRFY) Earnings Expected to Grow: Should You Buy?",
-          "Localiza Rent A Car SA - Sponsored ADR (LZRFY) Surges 6.8%: Is This an Indication of Further Gains?"
-        ],
-        "score": 65.0,
-        "reason": "A ação LOCALIZA    ON      NM (RENT3.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 6.4% ao ano) e o preço subiu 2.6% recentemente. Nas notícias recentes: \"Forward Air (FWRD) Q3 Earnings Top Estimates\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "stock"
-      },
-      "fiis": {
-        "ticker": "MXRF11.SA",
-        "name": "FII MAXI RENCI",
-        "price": 8.96,
-        "change_pct": 3.11,
-        "currency": "BRL",
-        "dividend_yield": 0.1272,
-        "pe_ratio": 12.8,
-        "sector": "Real Estate",
-        "market_cap": 4127223552,
-        "news": [],
-        "score": 60.0,
-        "reason": "O fundo imobiliário FII MAXI RENCI (MXRF11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 12.7% ao ano) e o preço subiu 3.1% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "fii"
-      }
-    }
-  },
-  {
     "date": "2026-11-30 23:50",
     "tips": {
       "crypto": null,
@@ -1955,6 +1915,64 @@
         "news": [],
         "score": 60.0,
         "reason": "O fundo imobiliário FII XP LOG  CI (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 12.6% ao ano) e o preço subiu 3.8% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "fii"
+      }
+    }
+  },
+  {
+    "date": "2026-12-18 23:15",
+    "tips": {
+      "crypto": {
+        "ticker": "ETH-USD",
+        "name": "Ethereum USD",
+        "price": 1517.4,
+        "change_pct": 5.72,
+        "currency": "USD",
+        "dividend_yield": null,
+        "pe_ratio": null,
+        "sector": null,
+        "market_cap": 185628065792,
+        "news": [
+          "Prediction: Could XRP Ever Be Worth $20?",
+          "Standard Chartered sees one crypto delivering nearly 100x returns",
+          "What Did OpenAI and Anthropic Find? Why It’s Likely Not a Cube Root Attack"
+        ],
+        "score": 70.0,
+        "reason": "Ethereum USD (ETH-USD) subiu bastante nos últimos dias (5.7%). Por isso chamou atenção entre as principais criptomoedas. Nas notícias recentes: \"Prediction: Could XRP Ever Be Worth $20?\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+        "kind": "crypto"
+      },
+      "stocks": {
+        "ticker": "PETR4.SA",
+        "name": "PETROBRAS   PN  ED  N2",
+        "price": 40.69,
+        "change_pct": 1.5,
+        "currency": "BRL",
+        "dividend_yield": 0.09140000000000001,
+        "pe_ratio": 3.6265595,
+        "sector": "Energy",
+        "market_cap": 555967250432,
+        "news": [
+          "Petrobras Stock And 2 Latin American Oil Producers Back In Focus",
+          "What Is SLB (SLB) Signaling With Its New Ultra Deepwater Subsea System?",
+          "Petrobras Revives Albacora to Unlock More Oil From Mature Assets"
+        ],
+        "score": 70.0,
+        "reason": "A ação PETROBRAS   PN  ED  N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.1% ao ano) e o preço está em leve alta (1.5%). Nas notícias recentes: \"Petrobras Stock And 2 Latin American Oil Producers Back In Focus\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "stock"
+      },
+      "fiis": {
+        "ticker": "XPLG11.SA",
+        "name": "FII XP LOG  CI",
+        "price": 81.34,
+        "change_pct": 4.15,
+        "currency": "BRL",
+        "dividend_yield": 0.126,
+        "pe_ratio": 16.075098,
+        "sector": "Real Estate",
+        "market_cap": 3254875904,
+        "news": [],
+        "score": 60.0,
+        "reason": "O fundo imobiliário FII XP LOG  CI (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 12.6% ao ano) e o preço subiu 4.2% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
         "kind": "fii"
       }
     }
