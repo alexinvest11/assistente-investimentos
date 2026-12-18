@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-17T21:39:50.948927",
+  "updated_at": "2026-12-18T01:07:10.767156",
   "tips": {
     "crypto": {
       "ticker": "ETH-USD",
       "name": "Ethereum USD",
-      "price": 1489.22,
-      "change_pct": 9.59,
+      "price": 1449.61,
+      "change_pct": 6.68,
       "currency": "USD",
       "dividend_yield": null,
       "pe_ratio": null,
       "sector": null,
-      "market_cap": 182374662144,
+      "market_cap": 177570594816,
       "news": [
         "Exchanges move coins off exposed keys, \nEthereum's Drake warns of a worse attack",
-        "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-        "Languishing Ether Finds Rare Edge Over Bitcoin on Quantum Fears"
+        "S&P Rates Ethereum Safest Network for DeFi Lending, Base Ranks Last",
+        "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development"
       ],
       "score": 70.0,
-      "reason": "Ethereum USD (ETH-USD) subiu bastante nos últimos dias (9.6%). Por isso chamou atenção entre as principais criptomoedas. Nas notícias recentes: \"Exchanges move coins off exposed keys, \nEthereum's Drake warns of a worse attack\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+      "reason": "Ethereum USD (ETH-USD) subiu bastante nos últimos dias (6.7%). Por isso chamou atenção entre as principais criptomoedas. Nas notícias recentes: \"Exchanges move coins off exposed keys, \nEthereum's Drake warns of a worse attack\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
       "kind": "crypto"
     },
     "stocks": {
@@ -31,12 +31,12 @@
       "sector": "Energy",
       "market_cap": 547769155584,
       "news": [
+        "Petrobras Stock And 2 Latin American Oil Producers Back In Focus",
         "What Is SLB (SLB) Signaling With Its New Ultra Deepwater Subsea System?",
-        "Petrobras Revives Albacora to Unlock More Oil From Mature Assets",
-        "Petrobras restarts Albacora production in Brazil’s Campos Basin"
+        "Petrobras Revives Albacora to Unlock More Oil From Mature Assets"
       ],
       "score": 80.0,
-      "reason": "A ação PETROBRAS   PN  ED  N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.4% ao ano) e o preço subiu 3.0% recentemente. Nas notícias recentes: \"What Is SLB (SLB) Signaling With Its New Ultra Deepwater Subsea System?\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "reason": "A ação PETROBRAS   PN  ED  N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.4% ao ano) e o preço subiu 3.0% recentemente. Nas notícias recentes: \"Petrobras Stock And 2 Latin American Oil Producers Back In Focus\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "stock"
     },
     "fiis": {
