@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-19T09:46:51.063144",
+  "updated_at": "2026-12-19T15:17:13.408441",
   "tips": {
     "crypto": {
       "ticker": "BTC-USD",
       "name": "Bitcoin USD",
-      "price": 46923.4,
-      "change_pct": 2.67,
+      "price": 47290.24,
+      "change_pct": 3.47,
       "currency": "USD",
       "dividend_yield": null,
       "pe_ratio": null,
       "sector": null,
-      "market_cap": 944488579072,
+      "market_cap": 951288004608,
       "news": [
-        "Stock market today: Dow, S&P 500, Nasdaq extend gains for third day, easing December losses",
-        "CleanSpark sells $372 million in bitcoin to fund Texas AI data centers",
-        "Bitcoin developer revises quantum defense, new plan dubbed Waystone"
+        "Traders Are Shorting 51 Million Shares of BlackRock’s Bitcoin ETF. What’s Driving the Selling?",
+        "Bold Claim: “Bitcoin Hits $200K by the End of 2027” per Salim Ismail. Coinbase and Strategy Holders Would Be the Big Winners",
+        "Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity’s Jurrien Timmer"
       ],
       "score": 55.0,
-      "reason": "Bitcoin USD (BTC-USD) está em alta de 2.7%. Foi a que teve melhor movimento entre as criptomoedas acompanhadas. Nas notícias recentes: \"Stock market today: Dow, S&P 500, Nasdaq extend gains for third day, easing December losses\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+      "reason": "Bitcoin USD (BTC-USD) está em alta de 3.5%. Foi a que teve melhor movimento entre as criptomoedas acompanhadas. Nas notícias recentes: \"Traders Are Shorting 51 Million Shares of BlackRock’s Bitcoin ETF. What’s Driving the Selling?\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
       "kind": "crypto"
     },
     "stocks": {
