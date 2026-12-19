@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-19T03:17:25.673701",
+  "updated_at": "2026-12-19T09:46:51.063144",
   "tips": {
     "crypto": {
-      "ticker": "ETH-USD",
-      "name": "Ethereum USD",
-      "price": 1556.56,
-      "change_pct": 8.45,
+      "ticker": "BTC-USD",
+      "name": "Bitcoin USD",
+      "price": 46923.4,
+      "change_pct": 2.67,
       "currency": "USD",
       "dividend_yield": null,
       "pe_ratio": null,
       "sector": null,
-      "market_cap": 190248239104,
+      "market_cap": 944488579072,
       "news": [
-        "Why the Faster Ethereum Timeline Applies to One Elliptic Curve, Not Every Asset",
-        "Weekly Wrap: Bitcoin Posts Another Losing Week",
-        "Prediction: Could XRP Ever Be Worth $20?"
+        "Stock market today: Dow, S&P 500, Nasdaq extend gains for third day, easing December losses",
+        "CleanSpark sells $372 million in bitcoin to fund Texas AI data centers",
+        "Bitcoin developer revises quantum defense, new plan dubbed Waystone"
       ],
-      "score": 70.0,
-      "reason": "Ethereum USD (ETH-USD) subiu bastante nos últimos dias (8.4%). Por isso chamou atenção entre as principais criptomoedas. Nas notícias recentes: \"Why the Faster Ethereum Timeline Applies to One Elliptic Curve, Not Every Asset\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+      "score": 55.0,
+      "reason": "Bitcoin USD (BTC-USD) está em alta de 2.7%. Foi a que teve melhor movimento entre as criptomoedas acompanhadas. Nas notícias recentes: \"Stock market today: Dow, S&P 500, Nasdaq extend gains for third day, easing December losses\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
       "kind": "crypto"
     },
     "stocks": {
       "ticker": "PETR4.SA",
-      "name": "PETROBRAS   PN  ED  N2",
-      "price": NaN,
-      "change_pct": NaN,
+      "name": "PETROBRAS   PN      N2",
+      "price": 40.69,
+      "change_pct": 1.5,
       "currency": "BRL",
       "dividend_yield": 0.09140000000000001,
-      "pe_ratio": 3.695731,
+      "pe_ratio": 3.6265595,
       "sector": "Energy",
       "market_cap": 555967250432,
       "news": [
@@ -35,23 +35,23 @@
         "What Is SLB (SLB) Signaling With Its New Ultra Deepwater Subsea System?",
         "Petrobras Revives Albacora to Unlock More Oil From Mature Assets"
       ],
-      "score": 60.0,
-      "reason": "A ação PETROBRAS   PN  ED  N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.1% ao ano). Nas notícias recentes: \"Petrobras Stock And 2 Latin American Oil Producers Back In Focus\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "score": 70.0,
+      "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.1% ao ano) e o preço está em leve alta (1.5%). Nas notícias recentes: \"Petrobras Stock And 2 Latin American Oil Producers Back In Focus\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "stock"
     },
     "fiis": {
-      "ticker": "HGLG11.SA",
-      "name": "FII HGLG PAXCI",
-      "price": NaN,
-      "change_pct": NaN,
+      "ticker": "XPLG11.SA",
+      "name": "FII XP LOG  CI",
+      "price": 81.34,
+      "change_pct": 4.15,
       "currency": "BRL",
-      "dividend_yield": 0.0989,
-      "pe_ratio": 9.866163,
+      "dividend_yield": 0.126,
+      "pe_ratio": 15.434534,
       "sector": "Real Estate",
-      "market_cap": 6095651840,
+      "market_cap": 3254875904,
       "news": [],
-      "score": 40.0,
-      "reason": "O fundo imobiliário FII HGLG PAXCI (HGLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.9% ao ano). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "score": 60.0,
+      "reason": "O fundo imobiliário FII XP LOG  CI (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 12.6% ao ano) e o preço subiu 4.2% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "fii"
     }
   }

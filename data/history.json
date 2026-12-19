@@ -1,63 +1,5 @@
 [
   {
-    "date": "2026-12-01 13:18",
-    "tips": {
-      "crypto": {
-        "ticker": "BTC-USD",
-        "name": "Bitcoin USD",
-        "price": 60892.72,
-        "change_pct": 2.28,
-        "currency": "USD",
-        "dividend_yield": null,
-        "pe_ratio": null,
-        "sector": null,
-        "market_cap": 1225416769536,
-        "news": [
-          "AI may have found a crack in quantum-proof encryption",
-          "Gold in 2027: The Royal Mint's Stuart O'Reilly reveals the forces shaping the price",
-          "Coinbase Stock Could Benefit From the Next Cryptocurrency Rally"
-        ],
-        "score": 55.0,
-        "reason": "Bitcoin USD (BTC-USD) está em alta de 2.3%. Foi a que teve melhor movimento entre as criptomoedas acompanhadas. Nas notícias recentes: \"AI may have found a crack in quantum-proof encryption\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
-        "kind": "crypto"
-      },
-      "stocks": {
-        "ticker": "PETR4.SA",
-        "name": "PETROBRAS   PN      N2",
-        "price": 41.83,
-        "change_pct": -0.74,
-        "currency": "BRL",
-        "dividend_yield": 0.0876,
-        "pe_ratio": 3.7992735,
-        "sector": "Energy",
-        "market_cap": 571543650304,
-        "news": [
-          "The 3 Highest-Yielding Dividend Stocks in Bridgewater’s Top Holdings",
-          "Petrobras Stock And Oil Supply Signals That Could Shift Integrated Energy Shares",
-          "Ultrapar Outperforms Petrobras YTD: Why PBR Still Has the Edge"
-        ],
-        "score": 65.0,
-        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.8% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"The 3 Highest-Yielding Dividend Stocks in Bridgewater’s Top Holdings\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "stock"
-      },
-      "fiis": {
-        "ticker": "VISC11.SA",
-        "name": "FII VINCI SCCI",
-        "price": 105.66,
-        "change_pct": 2.72,
-        "currency": "BRL",
-        "dividend_yield": 0.09539999999999998,
-        "pe_ratio": 71.39189,
-        "sector": "Real Estate",
-        "market_cap": 3046034176,
-        "news": [],
-        "score": 60.0,
-        "reason": "O fundo imobiliário FII VINCI SCCI (VISC11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.5% ao ano) e o preço subiu 2.7% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "fii"
-      }
-    }
-  },
-  {
     "date": "2026-12-02 12:06",
     "tips": {
       "crypto": null,
@@ -1991,6 +1933,64 @@
         "news": [],
         "score": 40.0,
         "reason": "O fundo imobiliário FII HGLG PAXCI (HGLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.9% ao ano). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "fii"
+      }
+    }
+  },
+  {
+    "date": "2026-12-19 09:46",
+    "tips": {
+      "crypto": {
+        "ticker": "BTC-USD",
+        "name": "Bitcoin USD",
+        "price": 46923.4,
+        "change_pct": 2.67,
+        "currency": "USD",
+        "dividend_yield": null,
+        "pe_ratio": null,
+        "sector": null,
+        "market_cap": 944488579072,
+        "news": [
+          "Stock market today: Dow, S&P 500, Nasdaq extend gains for third day, easing December losses",
+          "CleanSpark sells $372 million in bitcoin to fund Texas AI data centers",
+          "Bitcoin developer revises quantum defense, new plan dubbed Waystone"
+        ],
+        "score": 55.0,
+        "reason": "Bitcoin USD (BTC-USD) está em alta de 2.7%. Foi a que teve melhor movimento entre as criptomoedas acompanhadas. Nas notícias recentes: \"Stock market today: Dow, S&P 500, Nasdaq extend gains for third day, easing December losses\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+        "kind": "crypto"
+      },
+      "stocks": {
+        "ticker": "PETR4.SA",
+        "name": "PETROBRAS   PN      N2",
+        "price": 40.69,
+        "change_pct": 1.5,
+        "currency": "BRL",
+        "dividend_yield": 0.09140000000000001,
+        "pe_ratio": 3.6265595,
+        "sector": "Energy",
+        "market_cap": 555967250432,
+        "news": [
+          "Petrobras Stock And 2 Latin American Oil Producers Back In Focus",
+          "What Is SLB (SLB) Signaling With Its New Ultra Deepwater Subsea System?",
+          "Petrobras Revives Albacora to Unlock More Oil From Mature Assets"
+        ],
+        "score": 70.0,
+        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.1% ao ano) e o preço está em leve alta (1.5%). Nas notícias recentes: \"Petrobras Stock And 2 Latin American Oil Producers Back In Focus\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "stock"
+      },
+      "fiis": {
+        "ticker": "XPLG11.SA",
+        "name": "FII XP LOG  CI",
+        "price": 81.34,
+        "change_pct": 4.15,
+        "currency": "BRL",
+        "dividend_yield": 0.126,
+        "pe_ratio": 15.434534,
+        "sector": "Real Estate",
+        "market_cap": 3254875904,
+        "news": [],
+        "score": 60.0,
+        "reason": "O fundo imobiliário FII XP LOG  CI (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 12.6% ao ano) e o preço subiu 4.2% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
         "kind": "fii"
       }
     }
