@@ -1,45 +1,5 @@
 [
   {
-    "date": "2026-12-03 15:27",
-    "tips": {
-      "crypto": null,
-      "stocks": {
-        "ticker": "PETR4.SA",
-        "name": "PETROBRAS   PN      N2",
-        "price": 41.03,
-        "change_pct": -1.87,
-        "currency": "BRL",
-        "dividend_yield": 0.0876,
-        "pe_ratio": 3.726612,
-        "sector": "Energy",
-        "market_cap": 560612835328,
-        "news": [
-          "Brazil ties Venezuela's $1bn debt to energy deals as Petrobras eyes return",
-          "Petrobras Eyes Logistics Expansion to Tap Brazil's Fuel Demand",
-          "The 3 Highest-Yielding Dividend Stocks in Bridgewater’s Top Holdings"
-        ],
-        "score": 65.0,
-        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.8% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"Brazil ties Venezuela's $1bn debt to energy deals as Petrobras eyes return\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "stock"
-      },
-      "fiis": {
-        "ticker": "HGLG11.SA",
-        "name": "FII HGLG PAXCI",
-        "price": 143.41,
-        "change_pct": 0.27,
-        "currency": "BRL",
-        "dividend_yield": 0.09820000000000001,
-        "pe_ratio": 9.842828,
-        "sector": "Real Estate",
-        "market_cap": 4845476352,
-        "news": [],
-        "score": 50.0,
-        "reason": "O fundo imobiliário FII HGLG PAXCI (HGLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.8% ao ano) e o preço está em leve alta (0.3%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "fii"
-      }
-    }
-  },
-  {
     "date": "2026-12-04 08:48",
     "tips": {
       "crypto": null,
@@ -1975,6 +1935,64 @@
         ],
         "score": 55.0,
         "reason": "Bitcoin USD (BTC-USD) está em alta de 3.5%. Foi a que teve melhor movimento entre as criptomoedas acompanhadas. Nas notícias recentes: \"Traders Are Shorting 51 Million Shares of BlackRock’s Bitcoin ETF. What’s Driving the Selling?\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+        "kind": "crypto"
+      },
+      "stocks": {
+        "ticker": "PETR4.SA",
+        "name": "PETROBRAS   PN      N2",
+        "price": 40.69,
+        "change_pct": 1.5,
+        "currency": "BRL",
+        "dividend_yield": 0.09140000000000001,
+        "pe_ratio": 3.6265595,
+        "sector": "Energy",
+        "market_cap": 555967250432,
+        "news": [
+          "Petrobras Stock And 2 Latin American Oil Producers Back In Focus",
+          "What Is SLB (SLB) Signaling With Its New Ultra Deepwater Subsea System?",
+          "Petrobras Revives Albacora to Unlock More Oil From Mature Assets"
+        ],
+        "score": 70.0,
+        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.1% ao ano) e o preço está em leve alta (1.5%). Nas notícias recentes: \"Petrobras Stock And 2 Latin American Oil Producers Back In Focus\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "stock"
+      },
+      "fiis": {
+        "ticker": "XPLG11.SA",
+        "name": "FII XP LOG  CI",
+        "price": 81.34,
+        "change_pct": 4.15,
+        "currency": "BRL",
+        "dividend_yield": 0.126,
+        "pe_ratio": 15.434534,
+        "sector": "Real Estate",
+        "market_cap": 3254875904,
+        "news": [],
+        "score": 60.0,
+        "reason": "O fundo imobiliário FII XP LOG  CI (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 12.6% ao ano) e o preço subiu 4.2% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "fii"
+      }
+    }
+  },
+  {
+    "date": "2026-12-19 19:27",
+    "tips": {
+      "crypto": {
+        "ticker": "BTC-USD",
+        "name": "Bitcoin USD",
+        "price": 46987.2,
+        "change_pct": 2.81,
+        "currency": "USD",
+        "dividend_yield": null,
+        "pe_ratio": null,
+        "sector": null,
+        "market_cap": 945000939520,
+        "news": [
+          "Grant Cardone says he'll sell Bitcoin if it hits $1 million. His own forecast doesn't get it halfway there. So what now?",
+          "Circle Is Down 15% in a Month. What Will It Take to Get CRCL Stock Back to $50?",
+          "An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now?"
+        ],
+        "score": 55.0,
+        "reason": "Bitcoin USD (BTC-USD) está em alta de 2.8%. Foi a que teve melhor movimento entre as criptomoedas acompanhadas. Nas notícias recentes: \"Grant Cardone says he'll sell Bitcoin if it hits $1 million. His own forecast doesn't get it halfway there. So what now?\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
         "kind": "crypto"
       },
       "stocks": {
