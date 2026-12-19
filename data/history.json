@@ -1,45 +1,5 @@
 [
   {
-    "date": "2026-11-30 23:50",
-    "tips": {
-      "crypto": null,
-      "stocks": {
-        "ticker": "PETR4.SA",
-        "name": "PETROBRAS   PN      N2",
-        "price": 41.83,
-        "change_pct": -0.74,
-        "currency": "BRL",
-        "dividend_yield": 0.087,
-        "pe_ratio": 3.7992735,
-        "sector": "Energy",
-        "market_cap": 571543650304,
-        "news": [
-          "The 3 Highest-Yielding Dividend Stocks in Bridgewater’s Top Holdings",
-          "Petrobras Stock And Oil Supply Signals That Could Shift Integrated Energy Shares",
-          "Ultrapar Outperforms Petrobras YTD: Why PBR Still Has the Edge"
-        ],
-        "score": 65.0,
-        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.7% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"The 3 Highest-Yielding Dividend Stocks in Bridgewater’s Top Holdings\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "stock"
-      },
-      "fiis": {
-        "ticker": "VISC11.SA",
-        "name": "FII VINCI SCCI",
-        "price": 105.66,
-        "change_pct": 2.72,
-        "currency": "BRL",
-        "dividend_yield": 0.098,
-        "pe_ratio": 71.39189,
-        "sector": "Real Estate",
-        "market_cap": 3046034176,
-        "news": [],
-        "score": 60.0,
-        "reason": "O fundo imobiliário FII VINCI SCCI (VISC11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.8% ao ano) e o preço subiu 2.7% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "fii"
-      }
-    }
-  },
-  {
     "date": "2026-12-01 13:18",
     "tips": {
       "crypto": {
@@ -1973,6 +1933,64 @@
         "news": [],
         "score": 60.0,
         "reason": "O fundo imobiliário FII XP LOG  CI (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 12.6% ao ano) e o preço subiu 4.2% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "fii"
+      }
+    }
+  },
+  {
+    "date": "2026-12-19 03:17",
+    "tips": {
+      "crypto": {
+        "ticker": "ETH-USD",
+        "name": "Ethereum USD",
+        "price": 1556.56,
+        "change_pct": 8.45,
+        "currency": "USD",
+        "dividend_yield": null,
+        "pe_ratio": null,
+        "sector": null,
+        "market_cap": 190248239104,
+        "news": [
+          "Why the Faster Ethereum Timeline Applies to One Elliptic Curve, Not Every Asset",
+          "Weekly Wrap: Bitcoin Posts Another Losing Week",
+          "Prediction: Could XRP Ever Be Worth $20?"
+        ],
+        "score": 70.0,
+        "reason": "Ethereum USD (ETH-USD) subiu bastante nos últimos dias (8.4%). Por isso chamou atenção entre as principais criptomoedas. Nas notícias recentes: \"Why the Faster Ethereum Timeline Applies to One Elliptic Curve, Not Every Asset\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+        "kind": "crypto"
+      },
+      "stocks": {
+        "ticker": "PETR4.SA",
+        "name": "PETROBRAS   PN  ED  N2",
+        "price": NaN,
+        "change_pct": NaN,
+        "currency": "BRL",
+        "dividend_yield": 0.09140000000000001,
+        "pe_ratio": 3.695731,
+        "sector": "Energy",
+        "market_cap": 555967250432,
+        "news": [
+          "Petrobras Stock And 2 Latin American Oil Producers Back In Focus",
+          "What Is SLB (SLB) Signaling With Its New Ultra Deepwater Subsea System?",
+          "Petrobras Revives Albacora to Unlock More Oil From Mature Assets"
+        ],
+        "score": 60.0,
+        "reason": "A ação PETROBRAS   PN  ED  N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.1% ao ano). Nas notícias recentes: \"Petrobras Stock And 2 Latin American Oil Producers Back In Focus\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "stock"
+      },
+      "fiis": {
+        "ticker": "HGLG11.SA",
+        "name": "FII HGLG PAXCI",
+        "price": NaN,
+        "change_pct": NaN,
+        "currency": "BRL",
+        "dividend_yield": 0.0989,
+        "pe_ratio": 9.866163,
+        "sector": "Real Estate",
+        "market_cap": 6095651840,
+        "news": [],
+        "score": 40.0,
+        "reason": "O fundo imobiliário FII HGLG PAXCI (HGLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.9% ao ano). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
         "kind": "fii"
       }
     }
