@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T07:25:58.839749",
+  "updated_at": "2026-12-20T13:58:19.857447",
   "tips": {
     "crypto": null,
     "stocks": {
@@ -13,12 +13,12 @@
       "sector": "Energy",
       "market_cap": 555967250432,
       "news": [
+        "Retirees Are Collecting Big Checks From These High-Yield Energy Stocks Heading Into 2027",
         "Petrobras Stock And 2 Latin American Oil Producers Back In Focus",
-        "What Is SLB (SLB) Signaling With Its New Ultra Deepwater Subsea System?",
-        "Petrobras Revives Albacora to Unlock More Oil From Mature Assets"
+        "What Is SLB (SLB) Signaling With Its New Ultra Deepwater Subsea System?"
       ],
       "score": 70.0,
-      "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.1% ao ano) e o preço está em leve alta (1.5%). Nas notícias recentes: \"Petrobras Stock And 2 Latin American Oil Producers Back In Focus\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.1% ao ano) e o preço está em leve alta (1.5%). Nas notícias recentes: \"Retirees Are Collecting Big Checks From These High-Yield Energy Stocks Heading Into 2027\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "stock"
     },
     "fiis": {
