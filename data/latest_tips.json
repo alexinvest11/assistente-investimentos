@@ -1,25 +1,7 @@
 {
-  "updated_at": "2026-12-20T01:35:18.981707",
+  "updated_at": "2026-12-20T07:25:58.839749",
   "tips": {
-    "crypto": {
-      "ticker": "BTC-USD",
-      "name": "Bitcoin USD",
-      "price": 46992.49,
-      "change_pct": 2.82,
-      "currency": "USD",
-      "dividend_yield": null,
-      "pe_ratio": null,
-      "sector": null,
-      "market_cap": 945477976064,
-      "news": [
-        "France Drops Controversial Crypto Tax Plans From Its 2027 Budget",
-        "Prediction: Could Stellar (XLM) Reach $10 Before XRP (Ripple)?",
-        "Strategy Is Down 63% in a Year. What Will It Take to Get MSTR Stock Back to $160?"
-      ],
-      "score": 55.0,
-      "reason": "Bitcoin USD (BTC-USD) está em alta de 2.8%. Foi a que teve melhor movimento entre as criptomoedas acompanhadas. Nas notícias recentes: \"France Drops Controversial Crypto Tax Plans From Its 2027 Budget\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
-      "kind": "crypto"
-    },
+    "crypto": null,
     "stocks": {
       "ticker": "PETR4.SA",
       "name": "PETROBRAS   PN      N2",
@@ -27,7 +9,7 @@
       "change_pct": 1.5,
       "currency": "BRL",
       "dividend_yield": 0.09140000000000001,
-      "pe_ratio": 3.6265595,
+      "pe_ratio": 3.695731,
       "sector": "Energy",
       "market_cap": 555967250432,
       "news": [
