@@ -1,39 +1,39 @@
 {
-  "updated_at": "2026-12-21T08:10:50.023607",
+  "updated_at": "2026-12-21T18:27:54.856802",
   "tips": {
     "crypto": null,
     "stocks": {
       "ticker": "PETR4.SA",
       "name": "PETROBRAS   PN      N2",
-      "price": 40.69,
-      "change_pct": 1.5,
+      "price": 41.24,
+      "change_pct": 1.35,
       "currency": "BRL",
       "dividend_yield": 0.09140000000000001,
-      "pe_ratio": 3.6265595,
+      "pe_ratio": 3.7456858,
       "sector": "Energy",
-      "market_cap": 555967250432,
+      "market_cap": 563482198016,
       "news": [
         "Retirees Are Collecting Big Checks From These High-Yield Energy Stocks Heading Into 2027",
         "Petrobras Stock And 2 Latin American Oil Producers Back In Focus",
         "What Is SLB (SLB) Signaling With Its New Ultra Deepwater Subsea System?"
       ],
       "score": 70.0,
-      "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.1% ao ano) e o preço está em leve alta (1.5%). Nas notícias recentes: \"Retirees Are Collecting Big Checks From These High-Yield Energy Stocks Heading Into 2027\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.1% ao ano) e o preço está em leve alta (1.4%). Nas notícias recentes: \"Retirees Are Collecting Big Checks From These High-Yield Energy Stocks Heading Into 2027\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "stock"
     },
     "fiis": {
-      "ticker": "XPLG11.SA",
-      "name": "FII XP LOG  CI",
-      "price": 81.34,
-      "change_pct": 4.15,
+      "ticker": "KNRI11.SA",
+      "name": "FII KINEA   CI",
+      "price": 151.28,
+      "change_pct": 3.55,
       "currency": "BRL",
-      "dividend_yield": 0.126,
-      "pe_ratio": 15.434534,
+      "dividend_yield": 0.0907,
+      "pe_ratio": 10.265318,
       "sector": "Real Estate",
-      "market_cap": 3254875904,
+      "market_cap": 4266708224,
       "news": [],
       "score": 60.0,
-      "reason": "O fundo imobiliário FII XP LOG  CI (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 12.6% ao ano) e o preço subiu 4.2% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "reason": "O fundo imobiliário FII KINEA   CI (KNRI11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.1% ao ano) e o preço subiu 3.5% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "fii"
     }
   }
