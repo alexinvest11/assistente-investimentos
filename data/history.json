@@ -1,45 +1,5 @@
 [
   {
-    "date": "2026-12-08 15:03",
-    "tips": {
-      "crypto": null,
-      "stocks": {
-        "ticker": "PETR4.SA",
-        "name": "PETROBRAS   PN      N2",
-        "price": 40.92,
-        "change_pct": -0.12,
-        "currency": "BRL",
-        "dividend_yield": 0.08689999999999999,
-        "pe_ratio": 3.6470585,
-        "sector": "Energy",
-        "market_cap": 559109832704,
-        "news": [
-          "BP Secures New Venezuela License: Here's How It Fuels Upstream Growth",
-          "Petrobras Eyes Better Buzios Output With New Seismic Contract",
-          "Petrobras: 3 Key Takeaways for Long-Term Investors"
-        ],
-        "score": 65.0,
-        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.7% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"BP Secures New Venezuela License: Here's How It Fuels Upstream Growth\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "stock"
-      },
-      "fiis": {
-        "ticker": "XPLG11.SA",
-        "name": "FII XP LOG  CI  ER",
-        "price": 88.87,
-        "change_pct": 0.25,
-        "currency": "BRL",
-        "dividend_yield": 0.111,
-        "pe_ratio": 17.563242,
-        "sector": "Real Estate",
-        "market_cap": 3556194304,
-        "news": [],
-        "score": 50.0,
-        "reason": "O fundo imobiliário FII XP LOG  CI  ER (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.1% ao ano) e o preço está em leve alta (0.2%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "fii"
-      }
-    }
-  },
-  {
     "date": "2026-12-09 01:33",
     "tips": {
       "crypto": null,
@@ -1937,6 +1897,64 @@
         "news": [],
         "score": 50.0,
         "reason": "O fundo imobiliário FII HGRE PAXCI (HGRE11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 10.3% ao ano) e o preço está em leve alta (1.3%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "fii"
+      }
+    }
+  },
+  {
+    "date": "2026-12-22 21:46",
+    "tips": {
+      "crypto": {
+        "ticker": "BTC-USD",
+        "name": "Bitcoin USD",
+        "price": 47750.92,
+        "change_pct": 6.15,
+        "currency": "USD",
+        "dividend_yield": null,
+        "pe_ratio": null,
+        "sector": null,
+        "market_cap": 959276711936,
+        "news": [
+          "Could a $9.9 billion bitcoin options expiry on Christmas fuel volatility?",
+          "Japan's Daiwa prepares to launch crypto trading in 2027",
+          "Sector Update: Financial Stocks Higher Late Afternoon"
+        ],
+        "score": 75.0,
+        "reason": "Bitcoin USD (BTC-USD) subiu bastante nos últimos dias (6.2%). Por isso chamou atenção entre as principais criptomoedas. Nas notícias recentes: \"Could a $9.9 billion bitcoin options expiry on Christmas fuel volatility?\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+        "kind": "crypto"
+      },
+      "stocks": {
+        "ticker": "PETR4.SA",
+        "name": "PETROBRAS   PN      N2",
+        "price": 40.8,
+        "change_pct": 1.03,
+        "currency": "BRL",
+        "dividend_yield": 0.09140000000000001,
+        "pe_ratio": 3.7057219,
+        "sector": "Energy",
+        "market_cap": 557470187520,
+        "news": [
+          "Retirees Are Collecting Big Checks From These High-Yield Energy Stocks Heading Into 2027",
+          "Petrobras Stock And 2 Latin American Oil Producers Back In Focus",
+          "What Is SLB (SLB) Signaling With Its New Ultra Deepwater Subsea System?"
+        ],
+        "score": 70.0,
+        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.1% ao ano) e o preço está em leve alta (1.0%). Nas notícias recentes: \"Retirees Are Collecting Big Checks From These High-Yield Energy Stocks Heading Into 2027\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "stock"
+      },
+      "fiis": {
+        "ticker": "XPLG11.SA",
+        "name": "FII XP LOG  CI",
+        "price": 83.4,
+        "change_pct": 0.72,
+        "currency": "BRL",
+        "dividend_yield": 0.126,
+        "pe_ratio": 16.482214,
+        "sector": "Real Estate",
+        "market_cap": 3337308416,
+        "news": [],
+        "score": 50.0,
+        "reason": "O fundo imobiliário FII XP LOG  CI (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 12.6% ao ano) e o preço está em leve alta (0.7%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
         "kind": "fii"
       }
     }
