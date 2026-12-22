@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-22T01:08:30.114339",
+  "updated_at": "2026-12-22T08:16:31.102131",
   "tips": {
     "crypto": null,
     "stocks": {
       "ticker": "PETR4.SA",
       "name": "PETROBRAS   PN      N2",
-      "price": 41.57,
-      "change_pct": 2.16,
+      "price": 40.69,
+      "change_pct": 1.5,
       "currency": "BRL",
       "dividend_yield": 0.09140000000000001,
-      "pe_ratio": 3.7049909,
+      "pe_ratio": 3.7756584,
       "sector": "Energy",
       "market_cap": 567991074816,
       "news": [
@@ -17,23 +17,23 @@
         "Petrobras Stock And 2 Latin American Oil Producers Back In Focus",
         "What Is SLB (SLB) Signaling With Its New Ultra Deepwater Subsea System?"
       ],
-      "score": 80.0,
-      "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.1% ao ano) e o preço subiu 2.2% recentemente. Nas notícias recentes: \"Retirees Are Collecting Big Checks From These High-Yield Energy Stocks Heading Into 2027\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "score": 70.0,
+      "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.1% ao ano) e o preço está em leve alta (1.5%). Nas notícias recentes: \"Retirees Are Collecting Big Checks From These High-Yield Energy Stocks Heading Into 2027\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "stock"
     },
     "fiis": {
-      "ticker": "HGLG11.SA",
-      "name": "FII HGLG PAXCI",
-      "price": 147.0,
-      "change_pct": 2.26,
+      "ticker": "XPLG11.SA",
+      "name": "FII XP LOG  CI",
+      "price": 81.34,
+      "change_pct": 4.15,
       "currency": "BRL",
-      "dividend_yield": 0.0989,
-      "pe_ratio": 10.089225,
+      "dividend_yield": 0.126,
+      "pe_ratio": 16.659962,
       "sector": "Real Estate",
-      "market_cap": 6233466880,
+      "market_cap": 3313299200,
       "news": [],
       "score": 60.0,
-      "reason": "O fundo imobiliário FII HGLG PAXCI (HGLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.9% ao ano) e o preço subiu 2.3% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "reason": "O fundo imobiliário FII XP LOG  CI (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 12.6% ao ano) e o preço subiu 4.2% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "fii"
     }
   }
