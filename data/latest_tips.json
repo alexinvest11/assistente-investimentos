@@ -1,39 +1,39 @@
 {
-  "updated_at": "2026-12-21T18:27:54.856802",
+  "updated_at": "2026-12-22T01:08:30.114339",
   "tips": {
     "crypto": null,
     "stocks": {
       "ticker": "PETR4.SA",
       "name": "PETROBRAS   PN      N2",
-      "price": 41.24,
-      "change_pct": 1.35,
+      "price": 41.57,
+      "change_pct": 2.16,
       "currency": "BRL",
       "dividend_yield": 0.09140000000000001,
-      "pe_ratio": 3.7456858,
+      "pe_ratio": 3.7049909,
       "sector": "Energy",
-      "market_cap": 563482198016,
+      "market_cap": 567991074816,
       "news": [
         "Retirees Are Collecting Big Checks From These High-Yield Energy Stocks Heading Into 2027",
         "Petrobras Stock And 2 Latin American Oil Producers Back In Focus",
         "What Is SLB (SLB) Signaling With Its New Ultra Deepwater Subsea System?"
       ],
-      "score": 70.0,
-      "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.1% ao ano) e o preço está em leve alta (1.4%). Nas notícias recentes: \"Retirees Are Collecting Big Checks From These High-Yield Energy Stocks Heading Into 2027\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "score": 80.0,
+      "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.1% ao ano) e o preço subiu 2.2% recentemente. Nas notícias recentes: \"Retirees Are Collecting Big Checks From These High-Yield Energy Stocks Heading Into 2027\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "stock"
     },
     "fiis": {
-      "ticker": "KNRI11.SA",
-      "name": "FII KINEA   CI",
-      "price": 151.28,
-      "change_pct": 3.55,
+      "ticker": "HGLG11.SA",
+      "name": "FII HGLG PAXCI",
+      "price": 147.0,
+      "change_pct": 2.26,
       "currency": "BRL",
-      "dividend_yield": 0.0907,
-      "pe_ratio": 10.265318,
+      "dividend_yield": 0.0989,
+      "pe_ratio": 10.089225,
       "sector": "Real Estate",
-      "market_cap": 4266708224,
+      "market_cap": 6233466880,
       "news": [],
       "score": 60.0,
-      "reason": "O fundo imobiliário FII KINEA   CI (KNRI11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.1% ao ano) e o preço subiu 3.5% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "reason": "O fundo imobiliário FII HGLG PAXCI (HGLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.9% ao ano) e o preço subiu 2.3% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "fii"
     }
   }

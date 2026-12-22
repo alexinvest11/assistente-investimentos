@@ -1,63 +1,5 @@
 [
   {
-    "date": "2026-12-07 03:55",
-    "tips": {
-      "crypto": {
-        "ticker": "BTC-USD",
-        "name": "Bitcoin USD",
-        "price": 47124.31,
-        "change_pct": 9.54,
-        "currency": "USD",
-        "dividend_yield": null,
-        "pe_ratio": null,
-        "sector": null,
-        "market_cap": 947587383296,
-        "news": [
-          "Dow Jones Futures Fall As 23-Hour Stock Trading Begins; Nvidia In Focus",
-          "Harvard Dropped the AI Bomb in November, and Bitcoin Just Paid the Price",
-          "3 US Economic Events That Could Make or Break Bitcoin's Bounce This Week"
-        ],
-        "score": 75.0,
-        "reason": "Bitcoin USD (BTC-USD) subiu bastante nos últimos dias (9.5%). Por isso chamou atenção entre as principais criptomoedas. Nas notícias recentes: \"Dow Jones Futures Fall As 23-Hour Stock Trading Begins; Nvidia In Focus\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
-        "kind": "crypto"
-      },
-      "stocks": {
-        "ticker": "PETR4.SA",
-        "name": "PETROBRAS   PN      N2",
-        "price": 41.78,
-        "change_pct": 0.94,
-        "currency": "BRL",
-        "dividend_yield": 0.0877,
-        "pe_ratio": 3.7947319,
-        "sector": "Energy",
-        "market_cap": 570860437504,
-        "news": [
-          "5 High Dividend Stocks Picked By Billionaire Ray Dalio",
-          "KNOT Offshore: 3 Key Takeaways for Long-Term Investors",
-          "What KNOT Offshore Partners (KNOP) Said on Its Q3 Earnings Call"
-        ],
-        "score": 70.0,
-        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.8% ao ano) e o preço está em leve alta (0.9%). Nas notícias recentes: \"5 High Dividend Stocks Picked By Billionaire Ray Dalio\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "stock"
-      },
-      "fiis": {
-        "ticker": "XPLG11.SA",
-        "name": "FII XP LOG  CI  ER",
-        "price": 88.45,
-        "change_pct": 0.59,
-        "currency": "BRL",
-        "dividend_yield": 0.1112,
-        "pe_ratio": 17.480236,
-        "sector": "Real Estate",
-        "market_cap": 3539387392,
-        "news": [],
-        "score": 50.0,
-        "reason": "O fundo imobiliário FII XP LOG  CI  ER (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.1% ao ano) e o preço está em leve alta (0.6%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "fii"
-      }
-    }
-  },
-  {
     "date": "2026-12-07 14:30",
     "tips": {
       "crypto": {
@@ -1991,6 +1933,46 @@
         "news": [],
         "score": 60.0,
         "reason": "O fundo imobiliário FII KINEA   CI (KNRI11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.1% ao ano) e o preço subiu 3.5% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "fii"
+      }
+    }
+  },
+  {
+    "date": "2026-12-22 01:08",
+    "tips": {
+      "crypto": null,
+      "stocks": {
+        "ticker": "PETR4.SA",
+        "name": "PETROBRAS   PN      N2",
+        "price": 41.57,
+        "change_pct": 2.16,
+        "currency": "BRL",
+        "dividend_yield": 0.09140000000000001,
+        "pe_ratio": 3.7049909,
+        "sector": "Energy",
+        "market_cap": 567991074816,
+        "news": [
+          "Retirees Are Collecting Big Checks From These High-Yield Energy Stocks Heading Into 2027",
+          "Petrobras Stock And 2 Latin American Oil Producers Back In Focus",
+          "What Is SLB (SLB) Signaling With Its New Ultra Deepwater Subsea System?"
+        ],
+        "score": 80.0,
+        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.1% ao ano) e o preço subiu 2.2% recentemente. Nas notícias recentes: \"Retirees Are Collecting Big Checks From These High-Yield Energy Stocks Heading Into 2027\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "stock"
+      },
+      "fiis": {
+        "ticker": "HGLG11.SA",
+        "name": "FII HGLG PAXCI",
+        "price": 147.0,
+        "change_pct": 2.26,
+        "currency": "BRL",
+        "dividend_yield": 0.0989,
+        "pe_ratio": 10.089225,
+        "sector": "Real Estate",
+        "market_cap": 6233466880,
+        "news": [],
+        "score": 60.0,
+        "reason": "O fundo imobiliário FII HGLG PAXCI (HGLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.9% ao ano) e o preço subiu 2.3% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
         "kind": "fii"
       }
     }
