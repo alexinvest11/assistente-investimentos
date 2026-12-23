@@ -1,39 +1,39 @@
 {
-  "updated_at": "2026-12-23T08:06:11.354465",
+  "updated_at": "2026-12-23T16:10:25.191252",
   "tips": {
     "crypto": null,
     "stocks": {
       "ticker": "PETR4.SA",
       "name": "PETROBRAS   PN      N2",
-      "price": NaN,
-      "change_pct": NaN,
+      "price": 40.86,
+      "change_pct": 0.15,
       "currency": "BRL",
       "dividend_yield": 0.08810000000000001,
-      "pe_ratio": 3.7057219,
+      "pe_ratio": 3.7111716,
       "sector": "Energy",
-      "market_cap": 557470187520,
+      "market_cap": 558290042880,
       "news": [
+        "Petrobras Acquires Remaining 50% Stake in Offshore Brazil Assets, Signs Deal to Construct P-88 FPSO Unit",
         "Retirees Are Collecting Big Checks From These High-Yield Energy Stocks Heading Into 2027",
-        "Petrobras Stock And 2 Latin American Oil Producers Back In Focus",
-        "What Is SLB (SLB) Signaling With Its New Ultra Deepwater Subsea System?"
+        "Petrobras Stock And 2 Latin American Oil Producers Back In Focus"
       ],
-      "score": 60.0,
-      "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.8% ao ano). Nas notícias recentes: \"Retirees Are Collecting Big Checks From These High-Yield Energy Stocks Heading Into 2027\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "score": 70.0,
+      "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.8% ao ano) e o preço está em leve alta (0.1%). Nas notícias recentes: \"Petrobras Acquires Remaining 50% Stake in Offshore Brazil Assets, Signs Deal to Construct P-88 FPSO Unit\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "stock"
     },
     "fiis": {
-      "ticker": "HGLG11.SA",
-      "name": "FII HGLG PAXCI",
-      "price": 147.0,
-      "change_pct": 2.26,
+      "ticker": "HGRE11.SA",
+      "name": "FII HGRE PAXCI",
+      "price": 108.87,
+      "change_pct": 3.45,
       "currency": "BRL",
-      "dividend_yield": 0.0955,
-      "pe_ratio": 10.083048,
+      "dividend_yield": 0.09880000000000001,
+      "pe_ratio": 17.171925,
       "sector": "Real Estate",
-      "market_cap": 6229650432,
+      "market_cap": 1286600320,
       "news": [],
       "score": 60.0,
-      "reason": "O fundo imobiliário FII HGLG PAXCI (HGLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.6% ao ano) e o preço subiu 2.3% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "reason": "O fundo imobiliário FII HGRE PAXCI (HGRE11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.9% ao ano) e o preço subiu 3.5% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "fii"
     }
   }
