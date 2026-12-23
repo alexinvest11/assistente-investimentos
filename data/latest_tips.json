@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-22T21:46:28.776270",
+  "updated_at": "2026-12-23T01:54:29.986610",
   "tips": {
     "crypto": {
       "ticker": "BTC-USD",
       "name": "Bitcoin USD",
-      "price": 47750.92,
-      "change_pct": 6.15,
+      "price": 47074.4,
+      "change_pct": 4.65,
       "currency": "USD",
       "dividend_yield": null,
       "pe_ratio": null,
       "sector": null,
-      "market_cap": 959276711936,
+      "market_cap": 947709345792,
       "news": [
         "Could a $9.9 billion bitcoin options expiry on Christmas fuel volatility?",
         "Japan's Daiwa prepares to launch crypto trading in 2027",
-        "Sector Update: Financial Stocks Higher Late Afternoon"
+        "Bitcoin rallies above $49,000 as Anthropic research eases quantum fears"
       ],
-      "score": 75.0,
-      "reason": "Bitcoin USD (BTC-USD) subiu bastante nos últimos dias (6.2%). Por isso chamou atenção entre as principais criptomoedas. Nas notícias recentes: \"Could a $9.9 billion bitcoin options expiry on Christmas fuel volatility?\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+      "score": 55.0,
+      "reason": "Bitcoin USD (BTC-USD) está em alta de 4.7%. Foi a que teve melhor movimento entre as criptomoedas acompanhadas. Nas notícias recentes: \"Could a $9.9 billion bitcoin options expiry on Christmas fuel volatility?\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
       "kind": "crypto"
     },
     "stocks": {
