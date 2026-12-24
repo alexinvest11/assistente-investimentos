@@ -1,45 +1,5 @@
 [
   {
-    "date": "2026-12-11 10:44",
-    "tips": {
-      "crypto": null,
-      "stocks": {
-        "ticker": "PETR4.SA",
-        "name": "PETROBRAS   PN      N2",
-        "price": 41.42,
-        "change_pct": 0.58,
-        "currency": "BRL",
-        "dividend_yield": 0.0885,
-        "pe_ratio": 3.7620342,
-        "sector": "Energy",
-        "market_cap": 565941567488,
-        "news": [
-          "New Strong Buy Stocks for December 11th",
-          "Best Growth Stocks to Buy for December 11th",
-          "Best Value Stocks to Buy for December 11th"
-        ],
-        "score": 70.0,
-        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.8% ao ano) e o preço está em leve alta (0.6%). Nas notícias recentes: \"New Strong Buy Stocks for December 11th\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "stock"
-      },
-      "fiis": {
-        "ticker": "HGLG11.SA",
-        "name": "FII HGLG PAXCI  ER",
-        "price": 140.45,
-        "change_pct": -0.93,
-        "currency": "BRL",
-        "dividend_yield": 0.1,
-        "pe_ratio": 9.63967,
-        "sector": "Real Estate",
-        "market_cap": 5955717120,
-        "news": [],
-        "score": 45.0,
-        "reason": "O fundo imobiliário FII HGLG PAXCI  ER (HGLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 10.0% ao ano) e o preço está relativamente estável. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "fii"
-      }
-    }
-  },
-  {
     "date": "2026-12-12 03:53",
     "tips": {
       "crypto": {
@@ -1903,6 +1863,46 @@
   },
   {
     "date": "2026-12-23 21:45",
+    "tips": {
+      "crypto": null,
+      "stocks": {
+        "ticker": "PETR4.SA",
+        "name": "PETROBRAS   PN      N2",
+        "price": 41.04,
+        "change_pct": 0.59,
+        "currency": "BRL",
+        "dividend_yield": 0.08810000000000001,
+        "pe_ratio": 3.7275205,
+        "sector": "Energy",
+        "market_cap": 560749477888,
+        "news": [
+          "Global LNG Demand and Petrobras 22-Year Supply Agreement Lifted Cheniere Energy (LNG)",
+          "Petrobras Acquires Remaining 50% Stake in Offshore Brazil Assets, Signs Deal to Construct P-88 FPSO Unit",
+          "Retirees Are Collecting Big Checks From These High-Yield Energy Stocks Heading Into 2027"
+        ],
+        "score": 70.0,
+        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.8% ao ano) e o preço está em leve alta (0.6%). Nas notícias recentes: \"Global LNG Demand and Petrobras 22-Year Supply Agreement Lifted Cheniere Energy (LNG)\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "stock"
+      },
+      "fiis": {
+        "ticker": "XPLG11.SA",
+        "name": "FII XP LOG  CI",
+        "price": 86.15,
+        "change_pct": 3.3,
+        "currency": "BRL",
+        "dividend_yield": 0.1188,
+        "pe_ratio": 16.892157,
+        "sector": "Real Estate",
+        "market_cap": 3447351552,
+        "news": [],
+        "score": 60.0,
+        "reason": "O fundo imobiliário FII XP LOG  CI (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.9% ao ano) e o preço subiu 3.3% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "fii"
+      }
+    }
+  },
+  {
+    "date": "2026-12-24 02:07",
     "tips": {
       "crypto": null,
       "stocks": {
