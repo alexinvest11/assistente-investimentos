@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-24T09:41:53.010888",
+  "updated_at": "2026-12-24T16:57:35.927775",
   "tips": {
     "crypto": {
       "ticker": "BTC-USD",
       "name": "Bitcoin USD",
-      "price": 48195.95,
-      "change_pct": 2.55,
+      "price": 49792.61,
+      "change_pct": 5.94,
       "currency": "USD",
       "dividend_yield": null,
       "pe_ratio": null,
       "sector": null,
-      "market_cap": 969852190720,
+      "market_cap": 1002392256512,
       "news": [
-        "Why Is Intercontinental Exchange (ICE) Accepting USDC As Futures Margin?",
-        "Coinbase Just Erased $720 Billion From Its Stablecoin Forecast. Can Bitcoin Cope?",
-        "Worldcoin Rallies, Outpaces Bitcoin — Sam Altman’s 5 Principles For A New US AI Safety Agency And Eightco’s Massive WLD Bet Draw Attention"
+        "Was there even a bitcoin supercycle after crypto hit 2026 bear market?",
+        "Why the crash is the worst time to give up on crypto: Fmr CFTC Chair",
+        "Former CFTC Chair: Nothing you do with money is private anymore"
       ],
-      "score": 55.0,
-      "reason": "Bitcoin USD (BTC-USD) está em alta de 2.5%. Foi a que teve melhor movimento entre as criptomoedas acompanhadas. Nas notícias recentes: \"Why Is Intercontinental Exchange (ICE) Accepting USDC As Futures Margin?\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+      "score": 75.0,
+      "reason": "Bitcoin USD (BTC-USD) subiu bastante nos últimos dias (5.9%). Por isso chamou atenção entre as principais criptomoedas. Nas notícias recentes: \"Was there even a bitcoin supercycle after crypto hit 2026 bear market?\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
       "kind": "crypto"
     },
     "stocks": {

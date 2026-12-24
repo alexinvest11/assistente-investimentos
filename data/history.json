@@ -1,63 +1,5 @@
 [
   {
-    "date": "2026-12-12 19:09",
-    "tips": {
-      "crypto": {
-        "ticker": "BTC-USD",
-        "name": "Bitcoin USD",
-        "price": 47694.29,
-        "change_pct": 1.63,
-        "currency": "USD",
-        "dividend_yield": null,
-        "pe_ratio": null,
-        "sector": null,
-        "market_cap": 959452807168,
-        "news": [
-          "Bitcoin in the AI age: How real is the attack vector?",
-          "XRP’s Support at $0.73: What Could Break It and What Is Sustaining It?",
-          "How AI Labs Like Anthropic and OpenAI May Have Moved Up Bitcoin’s Q-Day"
-        ],
-        "score": 40.0,
-        "reason": "Bitcoin USD (BTC-USD) teve variação de 1.6%. Foi destacada entre as principais criptomoedas do momento. Nas notícias recentes: \"Bitcoin in the AI age: How real is the attack vector?\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
-        "kind": "crypto"
-      },
-      "stocks": {
-        "ticker": "RENT3.SA",
-        "name": "LOCALIZA    ON      NM",
-        "price": 27.61,
-        "change_pct": 1.66,
-        "currency": "BRL",
-        "dividend_yield": 0.0806,
-        "pe_ratio": 7.0254455,
-        "sector": "Industrials",
-        "market_cap": 30503483392,
-        "news": [
-          "Forward Air (FWRD) Q3 Earnings Top Estimates",
-          "Localiza Rent A Car SA - Sponsored ADR (LZRFY) Earnings Expected to Grow: Should You Buy?",
-          "Localiza Rent A Car SA - Sponsored ADR (LZRFY) Surges 6.8%: Is This an Indication of Further Gains?"
-        ],
-        "score": 65.0,
-        "reason": "A ação LOCALIZA    ON      NM (RENT3.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.1% ao ano) e o preço está em leve alta (1.7%). Nas notícias recentes: \"Forward Air (FWRD) Q3 Earnings Top Estimates\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "stock"
-      },
-      "fiis": {
-        "ticker": "XPLG11.SA",
-        "name": "FII XP LOG  CI  ER",
-        "price": 88.99,
-        "change_pct": 1.4,
-        "currency": "BRL",
-        "dividend_yield": 0.1106,
-        "pe_ratio": 17.586956,
-        "sector": "Real Estate",
-        "market_cap": 3560996096,
-        "news": [],
-        "score": 50.0,
-        "reason": "O fundo imobiliário FII XP LOG  CI  ER (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.1% ao ano) e o preço está em leve alta (1.4%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "fii"
-      }
-    }
-  },
-  {
     "date": "2026-12-13 08:19",
     "tips": {
       "crypto": {
@@ -1903,6 +1845,64 @@
         ],
         "score": 55.0,
         "reason": "Bitcoin USD (BTC-USD) está em alta de 2.5%. Foi a que teve melhor movimento entre as criptomoedas acompanhadas. Nas notícias recentes: \"Why Is Intercontinental Exchange (ICE) Accepting USDC As Futures Margin?\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+        "kind": "crypto"
+      },
+      "stocks": {
+        "ticker": "PETR4.SA",
+        "name": "PETROBRAS   PN      N2",
+        "price": 41.04,
+        "change_pct": 0.59,
+        "currency": "BRL",
+        "dividend_yield": 0.1182,
+        "pe_ratio": 3.7275205,
+        "sector": "Energy",
+        "market_cap": 560749477888,
+        "news": [
+          "Petrobras and EDF to develop 167.4MW wind farm in Brazil",
+          "Global LNG Demand and Petrobras 22-Year Supply Agreement Lifted Cheniere Energy (LNG)",
+          "Petrobras Acquires Remaining 50% Stake in Offshore Brazil Assets, Signs Deal to Construct P-88 FPSO Unit"
+        ],
+        "score": 70.0,
+        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 11.8% ao ano) e o preço está em leve alta (0.6%). Nas notícias recentes: \"Petrobras and EDF to develop 167.4MW wind farm in Brazil\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "stock"
+      },
+      "fiis": {
+        "ticker": "XPLG11.SA",
+        "name": "FII XP LOG  CI",
+        "price": 86.15,
+        "change_pct": 3.3,
+        "currency": "BRL",
+        "dividend_yield": 0.1142,
+        "pe_ratio": 17.025692,
+        "sector": "Real Estate",
+        "market_cap": 3447351552,
+        "news": [],
+        "score": 60.0,
+        "reason": "O fundo imobiliário FII XP LOG  CI (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.4% ao ano) e o preço subiu 3.3% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "fii"
+      }
+    }
+  },
+  {
+    "date": "2026-12-24 16:57",
+    "tips": {
+      "crypto": {
+        "ticker": "BTC-USD",
+        "name": "Bitcoin USD",
+        "price": 49792.61,
+        "change_pct": 5.94,
+        "currency": "USD",
+        "dividend_yield": null,
+        "pe_ratio": null,
+        "sector": null,
+        "market_cap": 1002392256512,
+        "news": [
+          "Was there even a bitcoin supercycle after crypto hit 2026 bear market?",
+          "Why the crash is the worst time to give up on crypto: Fmr CFTC Chair",
+          "Former CFTC Chair: Nothing you do with money is private anymore"
+        ],
+        "score": 75.0,
+        "reason": "Bitcoin USD (BTC-USD) subiu bastante nos últimos dias (5.9%). Por isso chamou atenção entre as principais criptomoedas. Nas notícias recentes: \"Was there even a bitcoin supercycle after crypto hit 2026 bear market?\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
         "kind": "crypto"
       },
       "stocks": {
