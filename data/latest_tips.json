@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-24T16:57:35.927775",
+  "updated_at": "2026-12-24T21:48:58.124242",
   "tips": {
     "crypto": {
       "ticker": "BTC-USD",
       "name": "Bitcoin USD",
-      "price": 49792.61,
-      "change_pct": 5.94,
+      "price": 48496.54,
+      "change_pct": 3.19,
       "currency": "USD",
       "dividend_yield": null,
       "pe_ratio": null,
       "sector": null,
-      "market_cap": 1002392256512,
+      "market_cap": 976253419520,
       "news": [
-        "Was there even a bitcoin supercycle after crypto hit 2026 bear market?",
-        "Why the crash is the worst time to give up on crypto: Fmr CFTC Chair",
-        "Former CFTC Chair: Nothing you do with money is private anymore"
+        "The future is becoming bitcoin's biggest challenge",
+        "The $6 billion crypto heist heard around the world",
+        "Prediction markets top $616B in trading volume through November"
       ],
-      "score": 75.0,
-      "reason": "Bitcoin USD (BTC-USD) subiu bastante nos últimos dias (5.9%). Por isso chamou atenção entre as principais criptomoedas. Nas notícias recentes: \"Was there even a bitcoin supercycle after crypto hit 2026 bear market?\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+      "score": 55.0,
+      "reason": "Bitcoin USD (BTC-USD) está em alta de 3.2%. Foi a que teve melhor movimento entre as criptomoedas acompanhadas. Nas notícias recentes: \"The future is becoming bitcoin's biggest challenge\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
       "kind": "crypto"
     },
     "stocks": {
