@@ -1,25 +1,7 @@
 {
-  "updated_at": "2026-12-25T08:48:50.012161",
+  "updated_at": "2026-12-25T16:09:55.027002",
   "tips": {
-    "crypto": {
-      "ticker": "BTC-USD",
-      "name": "Bitcoin USD",
-      "price": 49896.1,
-      "change_pct": 1.44,
-      "currency": "USD",
-      "dividend_yield": null,
-      "pe_ratio": null,
-      "sector": null,
-      "market_cap": 1004465881088,
-      "news": [
-        "The future is becoming bitcoin's biggest challenge",
-        "The $6 billion crypto heist heard around the world",
-        "Prediction markets top $616B in trading volume through November"
-      ],
-      "score": 40.0,
-      "reason": "Bitcoin USD (BTC-USD) teve variação de 1.4%. Foi destacada entre as principais criptomoedas do momento. Nas notícias recentes: \"The future is becoming bitcoin's biggest challenge\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
-      "kind": "crypto"
-    },
+    "crypto": null,
     "stocks": {
       "ticker": "PETR4.SA",
       "name": "PETROBRAS   PN      N2",
