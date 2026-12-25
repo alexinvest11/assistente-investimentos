@@ -1,45 +1,5 @@
 [
   {
-    "date": "2026-12-14 00:21",
-    "tips": {
-      "crypto": null,
-      "stocks": {
-        "ticker": "RENT3.SA",
-        "name": "LOCALIZA    ON      NM",
-        "price": 27.61,
-        "change_pct": 1.66,
-        "currency": "BRL",
-        "dividend_yield": 0.0806,
-        "pe_ratio": 7.0254455,
-        "sector": "Industrials",
-        "market_cap": 30503483392,
-        "news": [
-          "Forward Air (FWRD) Q3 Earnings Top Estimates",
-          "Localiza Rent A Car SA - Sponsored ADR (LZRFY) Earnings Expected to Grow: Should You Buy?",
-          "Localiza Rent A Car SA - Sponsored ADR (LZRFY) Surges 6.8%: Is This an Indication of Further Gains?"
-        ],
-        "score": 65.0,
-        "reason": "A ação LOCALIZA    ON      NM (RENT3.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.1% ao ano) e o preço está em leve alta (1.7%). Nas notícias recentes: \"Forward Air (FWRD) Q3 Earnings Top Estimates\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "stock"
-      },
-      "fiis": {
-        "ticker": "XPLG11.SA",
-        "name": "FII XP LOG  CI",
-        "price": 88.99,
-        "change_pct": 1.4,
-        "currency": "BRL",
-        "dividend_yield": 0.1106,
-        "pe_ratio": 17.586956,
-        "sector": "Real Estate",
-        "market_cap": 3560996096,
-        "news": [],
-        "score": 50.0,
-        "reason": "O fundo imobiliário FII XP LOG  CI (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.1% ao ano) e o preço está em leve alta (1.4%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "fii"
-      }
-    }
-  },
-  {
     "date": "2026-12-14 15:05",
     "tips": {
       "crypto": null,
@@ -1913,6 +1873,64 @@
         "currency": "BRL",
         "dividend_yield": 0.1182,
         "pe_ratio": 3.7275205,
+        "sector": "Energy",
+        "market_cap": 560749477888,
+        "news": [
+          "Petrobras and EDF to develop 167.4MW wind farm in Brazil",
+          "Global LNG Demand and Petrobras 22-Year Supply Agreement Lifted Cheniere Energy (LNG)",
+          "Petrobras Acquires Remaining 50% Stake in Offshore Brazil Assets, Signs Deal to Construct P-88 FPSO Unit"
+        ],
+        "score": 70.0,
+        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 11.8% ao ano) e o preço está em leve alta (0.6%). Nas notícias recentes: \"Petrobras and EDF to develop 167.4MW wind farm in Brazil\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "stock"
+      },
+      "fiis": {
+        "ticker": "XPLG11.SA",
+        "name": "FII XP LOG  CI",
+        "price": 86.15,
+        "change_pct": 3.3,
+        "currency": "BRL",
+        "dividend_yield": 0.1142,
+        "pe_ratio": 17.025692,
+        "sector": "Real Estate",
+        "market_cap": 3447351552,
+        "news": [],
+        "score": 60.0,
+        "reason": "O fundo imobiliário FII XP LOG  CI (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.4% ao ano) e o preço subiu 3.3% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "fii"
+      }
+    }
+  },
+  {
+    "date": "2026-12-25 02:01",
+    "tips": {
+      "crypto": {
+        "ticker": "BTC-USD",
+        "name": "Bitcoin USD",
+        "price": 49543.23,
+        "change_pct": 5.41,
+        "currency": "USD",
+        "dividend_yield": null,
+        "pe_ratio": null,
+        "sector": null,
+        "market_cap": 997088493568,
+        "news": [
+          "The future is becoming bitcoin's biggest challenge",
+          "The $6 billion crypto heist heard around the world",
+          "Prediction markets top $616B in trading volume through November"
+        ],
+        "score": 75.0,
+        "reason": "Bitcoin USD (BTC-USD) subiu bastante nos últimos dias (5.4%). Por isso chamou atenção entre as principais criptomoedas. Nas notícias recentes: \"The future is becoming bitcoin's biggest challenge\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+        "kind": "crypto"
+      },
+      "stocks": {
+        "ticker": "PETR4.SA",
+        "name": "PETROBRAS   PN      N2",
+        "price": 41.04,
+        "change_pct": 0.59,
+        "currency": "BRL",
+        "dividend_yield": 0.1182,
+        "pe_ratio": 3.657754,
         "sector": "Energy",
         "market_cap": 560749477888,
         "news": [
