@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-25T21:47:21.230720",
+  "updated_at": "2026-12-26T01:57:20.481058",
   "tips": {
-    "crypto": null,
+    "crypto": {
+      "ticker": "BTC-USD",
+      "name": "Bitcoin USD",
+      "price": 49978.83,
+      "change_pct": 1.61,
+      "currency": "USD",
+      "dividend_yield": null,
+      "pe_ratio": null,
+      "sector": null,
+      "market_cap": 1006437466112,
+      "news": [
+        "Two-Thirds of US Crypto ETFs Earn Too Little to Break Even",
+        "Metaplanet’s Major Shareholder Cuts Stake Below 10% after Selling 18.8M Shares",
+        "China Moves to Expand Bitcoin Mining Ban to Hardware Makers, Repair Firms"
+      ],
+      "score": 40.0,
+      "reason": "Bitcoin USD (BTC-USD) teve variação de 1.6%. Foi destacada entre as principais criptomoedas do momento. Nas notícias recentes: \"Two-Thirds of US Crypto ETFs Earn Too Little to Break Even\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+      "kind": "crypto"
+    },
     "stocks": {
       "ticker": "PETR4.SA",
       "name": "PETROBRAS   PN      N2",
