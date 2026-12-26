@@ -1,63 +1,5 @@
 [
   {
-    "date": "2026-12-17 10:52",
-    "tips": {
-      "crypto": {
-        "ticker": "BTC-USD",
-        "name": "Bitcoin USD",
-        "price": 45382.7,
-        "change_pct": 3.17,
-        "currency": "USD",
-        "dividend_yield": null,
-        "pe_ratio": null,
-        "sector": null,
-        "market_cap": 913485594624,
-        "news": [
-          "Coinbase takes on Wall Street with stock perpetuals",
-          "Circle vs. Strategy: Down 50% and 63%, Are These Beaten-Down Crypto Stocks Bargains or Value Traps for 2027?",
-          "Coinbase Puts S&P 500, Gold and Bitcoin ETF Exposure on Base With Tokens Tied to 11 iShares ETFs"
-        ],
-        "score": 55.0,
-        "reason": "Bitcoin USD (BTC-USD) está em alta de 3.2%. Foi a que teve melhor movimento entre as criptomoedas acompanhadas. Nas notícias recentes: \"Coinbase takes on Wall Street with stock perpetuals\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
-        "kind": "crypto"
-      },
-      "stocks": {
-        "ticker": "PETR4.SA",
-        "name": "PETROBRAS   PN  ED  N2",
-        "price": 38.91,
-        "change_pct": -0.33,
-        "currency": "BRL",
-        "dividend_yield": 0.0942,
-        "pe_ratio": 3.4679143,
-        "sector": "Energy",
-        "market_cap": 531646251008,
-        "news": [
-          "What Is SLB (SLB) Signaling With Its New Ultra Deepwater Subsea System?",
-          "Petrobras Revives Albacora to Unlock More Oil From Mature Assets",
-          "Petrobras restarts Albacora production in Brazil’s Campos Basin"
-        ],
-        "score": 65.0,
-        "reason": "A ação PETROBRAS   PN  ED  N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.4% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"What Is SLB (SLB) Signaling With Its New Ultra Deepwater Subsea System?\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "stock"
-      },
-      "fiis": {
-        "ticker": "KNRI11.SA",
-        "name": "FII KINEA   CI",
-        "price": 147.39,
-        "change_pct": 0.91,
-        "currency": "BRL",
-        "dividend_yield": 0.08960000000000001,
-        "pe_ratio": 10.001357,
-        "sector": "Real Estate",
-        "market_cap": 4156994560,
-        "news": [],
-        "score": 50.0,
-        "reason": "O fundo imobiliário FII KINEA   CI (KNRI11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.0% ao ano) e o preço está em leve alta (0.9%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "fii"
-      }
-    }
-  },
-  {
     "date": "2026-12-17 17:01",
     "tips": {
       "crypto": {
@@ -1921,6 +1863,46 @@
   },
   {
     "date": "2026-12-26 15:27",
+    "tips": {
+      "crypto": null,
+      "stocks": {
+        "ticker": "PETR4.SA",
+        "name": "PETROBRAS   PN      N2",
+        "price": 41.04,
+        "change_pct": 0.59,
+        "currency": "BRL",
+        "dividend_yield": 0.1182,
+        "pe_ratio": 3.7275205,
+        "sector": "Energy",
+        "market_cap": 560749477888,
+        "news": [
+          "Petrobras and EDF to develop 167.4MW wind farm in Brazil",
+          "Global LNG Demand and Petrobras 22-Year Supply Agreement Lifted Cheniere Energy (LNG)",
+          "Petrobras Acquires Remaining 50% Stake in Offshore Brazil Assets, Signs Deal to Construct P-88 FPSO Unit"
+        ],
+        "score": 70.0,
+        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 11.8% ao ano) e o preço está em leve alta (0.6%). Nas notícias recentes: \"Petrobras and EDF to develop 167.4MW wind farm in Brazil\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "stock"
+      },
+      "fiis": {
+        "ticker": "XPLG11.SA",
+        "name": "FII XP LOG  CI",
+        "price": 86.15,
+        "change_pct": 3.3,
+        "currency": "BRL",
+        "dividend_yield": 0.1142,
+        "pe_ratio": 17.025692,
+        "sector": "Real Estate",
+        "market_cap": 3447351552,
+        "news": [],
+        "score": 60.0,
+        "reason": "O fundo imobiliário FII XP LOG  CI (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.4% ao ano) e o preço subiu 3.3% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "fii"
+      }
+    }
+  },
+  {
+    "date": "2026-12-26 19:50",
     "tips": {
       "crypto": null,
       "stocks": {
