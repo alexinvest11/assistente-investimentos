@@ -1,45 +1,5 @@
 [
   {
-    "date": "2026-12-16 23:40",
-    "tips": {
-      "crypto": null,
-      "stocks": {
-        "ticker": "B3SA3.SA",
-        "name": "B3          ON      NM",
-        "price": 15.15,
-        "change_pct": 3.34,
-        "currency": "BRL",
-        "dividend_yield": 0.0513,
-        "pe_ratio": 14.027777,
-        "sector": "Financial Services",
-        "market_cap": 75352760320,
-        "news": [
-          "B3 (BOVESPA:B3SA3) Stock Sees Fair Value Cut As Analysts Turn More Cautious",
-          "B3 SA - Brasil Bolsa Balcao (BOLSY) Q3 2026 Earnings Call Highlights: Revenue Up 11% as ...",
-          "B3 SA - Brasil Bolsa Balcao (BOLSY) Q4 2025 Earnings Call Highlights: Strong Revenue Growth and ..."
-        ],
-        "score": 70.0,
-        "reason": "A ação B3          ON      NM (B3SA3.SA) foi destacada porque paga cerca de 5.1% ao ano em proventos e o preço subiu 3.3% recentemente. Nas notícias recentes: \"B3 (BOVESPA:B3SA3) Stock Sees Fair Value Cut As Analysts Turn More Cautious\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "stock"
-      },
-      "fiis": {
-        "ticker": "KNRI11.SA",
-        "name": "FII KINEA   CI",
-        "price": 147.39,
-        "change_pct": 0.91,
-        "currency": "BRL",
-        "dividend_yield": 0.0904,
-        "pe_ratio": 10.001357,
-        "sector": "Real Estate",
-        "market_cap": 4156994560,
-        "news": [],
-        "score": 50.0,
-        "reason": "O fundo imobiliário FII KINEA   CI (KNRI11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.0% ao ano) e o preço está em leve alta (0.9%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "fii"
-      }
-    }
-  },
-  {
     "date": "2026-12-17 04:01",
     "tips": {
       "crypto": {
@@ -1941,6 +1901,46 @@
         "reason": "Bitcoin USD (BTC-USD) teve variação de 1.6%. Foi destacada entre as principais criptomoedas do momento. Nas notícias recentes: \"Two-Thirds of US Crypto ETFs Earn Too Little to Break Even\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
         "kind": "crypto"
       },
+      "stocks": {
+        "ticker": "PETR4.SA",
+        "name": "PETROBRAS   PN      N2",
+        "price": 41.04,
+        "change_pct": 0.59,
+        "currency": "BRL",
+        "dividend_yield": 0.1182,
+        "pe_ratio": 3.7275205,
+        "sector": "Energy",
+        "market_cap": 560749477888,
+        "news": [
+          "Petrobras and EDF to develop 167.4MW wind farm in Brazil",
+          "Global LNG Demand and Petrobras 22-Year Supply Agreement Lifted Cheniere Energy (LNG)",
+          "Petrobras Acquires Remaining 50% Stake in Offshore Brazil Assets, Signs Deal to Construct P-88 FPSO Unit"
+        ],
+        "score": 70.0,
+        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 11.8% ao ano) e o preço está em leve alta (0.6%). Nas notícias recentes: \"Petrobras and EDF to develop 167.4MW wind farm in Brazil\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "stock"
+      },
+      "fiis": {
+        "ticker": "XPLG11.SA",
+        "name": "FII XP LOG  CI",
+        "price": 86.15,
+        "change_pct": 3.3,
+        "currency": "BRL",
+        "dividend_yield": 0.1142,
+        "pe_ratio": 17.025692,
+        "sector": "Real Estate",
+        "market_cap": 3447351552,
+        "news": [],
+        "score": 60.0,
+        "reason": "O fundo imobiliário FII XP LOG  CI (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.4% ao ano) e o preço subiu 3.3% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "fii"
+      }
+    }
+  },
+  {
+    "date": "2026-12-26 08:04",
+    "tips": {
+      "crypto": null,
       "stocks": {
         "ticker": "PETR4.SA",
         "name": "PETROBRAS   PN      N2",
