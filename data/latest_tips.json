@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-27T10:52:14.585991",
+  "updated_at": "2026-12-27T17:13:56.074555",
   "tips": {
-    "crypto": null,
+    "crypto": {
+      "ticker": "BTC-USD",
+      "name": "Bitcoin USD",
+      "price": 49877.45,
+      "change_pct": 1.18,
+      "currency": "USD",
+      "dividend_yield": null,
+      "pe_ratio": null,
+      "sector": null,
+      "market_cap": 1004190957568,
+      "news": [
+        "XRP could post worst-ever Q4 loss",
+        "Trump's index-style stocks won as his namesake brand lost $3 billion: Chart of the Day",
+        "Bit Digital Q3: What Investors Should Know"
+      ],
+      "score": 40.0,
+      "reason": "Bitcoin USD (BTC-USD) teve variação de 1.2%. Foi destacada entre as principais criptomoedas do momento. Nas notícias recentes: \"XRP could post worst-ever Q4 loss\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+      "kind": "crypto"
+    },
     "stocks": {
       "ticker": "PETR4.SA",
       "name": "PETROBRAS   PN  EDJ N2",
