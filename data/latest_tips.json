@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-27T03:39:38.278640",
+  "updated_at": "2026-12-27T10:52:14.585991",
   "tips": {
     "crypto": null,
     "stocks": {
       "ticker": "PETR4.SA",
-      "name": "PETROBRAS   PN      N2",
+      "name": "PETROBRAS   PN  EDJ N2",
       "price": 41.04,
       "change_pct": 0.59,
       "currency": "BRL",
       "dividend_yield": 0.1182,
-      "pe_ratio": 3.657754,
+      "pe_ratio": 3.7275205,
       "sector": "Energy",
       "market_cap": 560749477888,
       "news": [
@@ -18,7 +18,7 @@
         "Petrobras Acquires Remaining 50% Stake in Offshore Brazil Assets, Signs Deal to Construct P-88 FPSO Unit"
       ],
       "score": 70.0,
-      "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 11.8% ao ano) e o preço está em leve alta (0.6%). Nas notícias recentes: \"Petrobras and EDF to develop 167.4MW wind farm in Brazil\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "reason": "A ação PETROBRAS   PN  EDJ N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 11.8% ao ano) e o preço está em leve alta (0.6%). Nas notícias recentes: \"Petrobras and EDF to develop 167.4MW wind farm in Brazil\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "stock"
     },
     "fiis": {
