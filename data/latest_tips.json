@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-28T20:30:21.510184",
+  "updated_at": "2026-12-29T03:21:35.148265",
   "tips": {
     "crypto": null,
     "stocks": {
       "ticker": "PETR4.SA",
       "name": "PETROBRAS   PN  EDJ N2",
-      "price": 41.62,
-      "change_pct": 1.41,
+      "price": 41.04,
+      "change_pct": 0.59,
       "currency": "BRL",
       "dividend_yield": 0.1182,
       "pe_ratio": 3.7103386,
@@ -18,22 +18,22 @@
         "Petrobras and EDF to develop 167.4MW wind farm in Brazil"
       ],
       "score": 70.0,
-      "reason": "A ação PETROBRAS   PN  EDJ N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 11.8% ao ano) e o preço está em leve alta (1.4%). Nas notícias recentes: \"Petrobras Taps Wind Power to Lower Costs and Diversify Portfolio\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "reason": "A ação PETROBRAS   PN  EDJ N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 11.8% ao ano) e o preço está em leve alta (0.6%). Nas notícias recentes: \"Petrobras Taps Wind Power to Lower Costs and Diversify Portfolio\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "stock"
     },
     "fiis": {
-      "ticker": "HGLG11.SA",
-      "name": "FII HGLG PAXCI",
-      "price": 149.07,
-      "change_pct": 0.24,
+      "ticker": "XPLG11.SA",
+      "name": "FII XP LOG  CI",
+      "price": 86.15,
+      "change_pct": 3.3,
       "currency": "BRL",
-      "dividend_yield": 0.0944,
-      "pe_ratio": 10.2312975,
+      "dividend_yield": 0.1142,
+      "pe_ratio": 16.752964,
       "sector": "Real Estate",
-      "market_cap": 6321244672,
+      "market_cap": 3392129792,
       "news": [],
-      "score": 50.0,
-      "reason": "O fundo imobiliário FII HGLG PAXCI (HGLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.4% ao ano) e o preço está em leve alta (0.2%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "score": 60.0,
+      "reason": "O fundo imobiliário FII XP LOG  CI (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.4% ao ano) e o preço subiu 3.3% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "fii"
     }
   }
