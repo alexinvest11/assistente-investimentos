@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-29T03:21:35.148265",
+  "updated_at": "2026-12-29T11:53:34.655914",
   "tips": {
     "crypto": null,
     "stocks": {
       "ticker": "PETR4.SA",
       "name": "PETROBRAS   PN  EDJ N2",
-      "price": 41.04,
-      "change_pct": 0.59,
+      "price": 41.63,
+      "change_pct": 1.44,
       "currency": "BRL",
-      "dividend_yield": 0.1182,
+      "dividend_yield": 0.1165,
       "pe_ratio": 3.7103386,
       "sector": "Energy",
       "market_cap": 568810930176,
@@ -18,22 +18,22 @@
         "Petrobras and EDF to develop 167.4MW wind farm in Brazil"
       ],
       "score": 70.0,
-      "reason": "A ação PETROBRAS   PN  EDJ N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 11.8% ao ano) e o preço está em leve alta (0.6%). Nas notícias recentes: \"Petrobras Taps Wind Power to Lower Costs and Diversify Portfolio\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "reason": "A ação PETROBRAS   PN  EDJ N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 11.7% ao ano) e o preço está em leve alta (1.4%). Nas notícias recentes: \"Petrobras Taps Wind Power to Lower Costs and Diversify Portfolio\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "stock"
     },
     "fiis": {
-      "ticker": "XPLG11.SA",
-      "name": "FII XP LOG  CI",
-      "price": 86.15,
-      "change_pct": 3.3,
+      "ticker": "MXRF11.SA",
+      "name": "FII MAXI RENCI",
+      "price": 8.83,
+      "change_pct": 0.34,
       "currency": "BRL",
-      "dividend_yield": 0.1142,
-      "pe_ratio": 16.752964,
+      "dividend_yield": 0.1291,
+      "pe_ratio": 12.614285,
       "sector": "Real Estate",
-      "market_cap": 3392129792,
+      "market_cap": 4067341824,
       "news": [],
-      "score": 60.0,
-      "reason": "O fundo imobiliário FII XP LOG  CI (XPLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.4% ao ano) e o preço subiu 3.3% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "score": 50.0,
+      "reason": "O fundo imobiliário FII MAXI RENCI (MXRF11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 12.9% ao ano) e o preço está em leve alta (0.3%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "fii"
     }
   }
