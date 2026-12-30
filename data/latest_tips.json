@@ -1,57 +1,57 @@
 {
-  "updated_at": "2026-12-30T08:51:56.070372",
+  "updated_at": "2026-12-30T16:43:51.923550",
   "tips": {
     "crypto": {
       "ticker": "ETH-USD",
       "name": "Ethereum USD",
-      "price": 1576.12,
-      "change_pct": 2.6,
+      "price": 1572.03,
+      "change_pct": 2.33,
       "currency": "USD",
       "dividend_yield": null,
       "pe_ratio": null,
       "sector": null,
-      "market_cap": 192894287872,
+      "market_cap": 192257835008,
       "news": [
-        "Solana Had Only 2 Green Months in 2026. Can 2027 Break the Pattern?",
-        "Was Bittensor Exploited? On-Chain Transfers Show a $12 Million Token Dump",
-        "21shares to Close Ethereum, Solana and Dogecoin ETFs, Bringing January Closures to Nine"
+        "Bitcoin Struggles to Hold Recovery as Crypto ETFs Record $1.7B December Outflows",
+        "Bittensor Freezes Network as Roughly 229,000 TAO Drained From Five Accounts",
+        "Exchange-Traded Funds Higher, Equity Futures Mixed Pre-Bell Wednesday Ahead of FOMC Meeting Minutes"
       ],
       "score": 50.0,
-      "reason": "Ethereum USD (ETH-USD) está em alta de 2.6%. Foi a que teve melhor movimento entre as criptomoedas acompanhadas. Nas notícias recentes: \"Solana Had Only 2 Green Months in 2026. Can 2027 Break the Pattern?\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+      "reason": "Ethereum USD (ETH-USD) está em alta de 2.3%. Foi a que teve melhor movimento entre as criptomoedas acompanhadas. Nas notícias recentes: \"Bitcoin Struggles to Hold Recovery as Crypto ETFs Record $1.7B December Outflows\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
       "kind": "crypto"
     },
     "stocks": {
-      "ticker": "RENT3.SA",
-      "name": "LOCALIZA    ON      NM",
-      "price": 28.27,
-      "change_pct": 2.28,
+      "ticker": "PETR4.SA",
+      "name": "PETROBRAS   PN  EDJ N2",
+      "price": 41.73,
+      "change_pct": -0.9,
       "currency": "BRL",
-      "dividend_yield": 0.08220000000000001,
-      "pe_ratio": 7.211735,
-      "sector": "Industrials",
-      "market_cap": 31232649216,
+      "dividend_yield": 0.1152,
+      "pe_ratio": 3.7901907,
+      "sector": "Energy",
+      "market_cap": 570177290240,
       "news": [
-        "Forward Air (FWRD) Q3 Earnings Top Estimates",
-        "Localiza Rent A Car SA - Sponsored ADR (LZRFY) Earnings Expected to Grow: Should You Buy?",
-        "Localiza Rent A Car SA - Sponsored ADR (LZRFY) Surges 6.8%: Is This an Indication of Further Gains?"
+        "Exxon Mobil Is Up 30% This Year and CNBC’s Jim Lebenthal Thinks the Energy Bull Market Is Just Beginning",
+        "Petrobras Taps Wind Power to Lower Costs and Diversify Portfolio",
+        "3 Oil Stocks Retail Investors Are Reading Up On As Hard Assets Return"
       ],
-      "score": 75.0,
-      "reason": "A ação LOCALIZA    ON      NM (RENT3.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.2% ao ano) e o preço subiu 2.3% recentemente. Nas notícias recentes: \"Forward Air (FWRD) Q3 Earnings Top Estimates\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "score": 65.0,
+      "reason": "A ação PETROBRAS   PN  EDJ N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 11.5% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"Exxon Mobil Is Up 30% This Year and CNBC’s Jim Lebenthal Thinks the Energy Bull Market Is Just Beginning\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "stock"
     },
     "fiis": {
-      "ticker": "KNRI11.SA",
-      "name": "FII KINEA   CI",
-      "price": 158.5,
-      "change_pct": 2.35,
+      "ticker": "HGBS11.SA",
+      "name": "FII HEDGEBS CI",
+      "price": 18.01,
+      "change_pct": 0.06,
       "currency": "BRL",
-      "dividend_yield": 0.0833,
-      "pe_ratio": 10.755241,
+      "dividend_yield": 0.1133,
+      "pe_ratio": 16.372726,
       "sector": "Real Estate",
-      "market_cap": 4470341632,
+      "market_cap": 2325685504,
       "news": [],
-      "score": 60.0,
-      "reason": "O fundo imobiliário FII KINEA   CI (KNRI11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 8.3% ao ano) e o preço subiu 2.4% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "score": 50.0,
+      "reason": "O fundo imobiliário FII HEDGEBS CI (HGBS11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.3% ao ano) e o preço está em leve alta (0.1%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "fii"
     }
   }
