@@ -1,39 +1,39 @@
 {
-  "updated_at": "2026-12-29T19:27:49.328667",
+  "updated_at": "2026-12-30T01:03:02.676891",
   "tips": {
     "crypto": null,
     "stocks": {
       "ticker": "RENT3.SA",
       "name": "LOCALIZA    ON      NM",
-      "price": 28.39,
-      "change_pct": 2.72,
+      "price": 28.27,
+      "change_pct": 2.28,
       "currency": "BRL",
       "dividend_yield": 0.0824,
-      "pe_ratio": 7.2239184,
+      "pe_ratio": 7.211735,
       "sector": "Industrials",
-      "market_cap": 31365224448,
+      "market_cap": 31232649216,
       "news": [
         "Forward Air (FWRD) Q3 Earnings Top Estimates",
         "Localiza Rent A Car SA - Sponsored ADR (LZRFY) Earnings Expected to Grow: Should You Buy?",
         "Localiza Rent A Car SA - Sponsored ADR (LZRFY) Surges 6.8%: Is This an Indication of Further Gains?"
       ],
       "score": 75.0,
-      "reason": "A ação LOCALIZA    ON      NM (RENT3.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.2% ao ano) e o preço subiu 2.7% recentemente. Nas notícias recentes: \"Forward Air (FWRD) Q3 Earnings Top Estimates\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "reason": "A ação LOCALIZA    ON      NM (RENT3.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 8.2% ao ano) e o preço subiu 2.3% recentemente. Nas notícias recentes: \"Forward Air (FWRD) Q3 Earnings Top Estimates\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "stock"
     },
     "fiis": {
-      "ticker": "HGLG11.SA",
-      "name": "FII HGLG PAXCI",
-      "price": 149.28,
-      "change_pct": 1.0,
+      "ticker": "KNRI11.SA",
+      "name": "FII KINEA   CI",
+      "price": 158.5,
+      "change_pct": 2.35,
       "currency": "BRL",
-      "dividend_yield": 0.095,
-      "pe_ratio": 10.24571,
+      "dividend_yield": 0.0852,
+      "pe_ratio": 10.755241,
       "sector": "Real Estate",
-      "market_cap": 6330148864,
+      "market_cap": 4470341632,
       "news": [],
-      "score": 50.0,
-      "reason": "O fundo imobiliário FII HGLG PAXCI (HGLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.5% ao ano) e o preço está em leve alta (1.0%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "score": 60.0,
+      "reason": "O fundo imobiliário FII KINEA   CI (KNRI11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 8.5% ao ano) e o preço subiu 2.4% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "fii"
     }
   }
