@@ -1,57 +1,57 @@
 {
-  "updated_at": "2026-12-30T16:43:51.923550",
+  "updated_at": "2026-12-30T22:36:52.887139",
   "tips": {
     "crypto": {
-      "ticker": "ETH-USD",
-      "name": "Ethereum USD",
-      "price": 1572.03,
-      "change_pct": 2.33,
+      "ticker": "BTC-USD",
+      "name": "Bitcoin USD",
+      "price": 49563.85,
+      "change_pct": 3.19,
       "currency": "USD",
       "dividend_yield": null,
       "pe_ratio": null,
       "sector": null,
-      "market_cap": 192257835008,
+      "market_cap": 998108102656,
       "news": [
-        "Bitcoin Struggles to Hold Recovery as Crypto ETFs Record $1.7B December Outflows",
-        "Bittensor Freezes Network as Roughly 229,000 TAO Drained From Five Accounts",
-        "Exchange-Traded Funds Higher, Equity Futures Mixed Pre-Bell Wednesday Ahead of FOMC Meeting Minutes"
+        "Bitcoin is headed for its first back-to-back losing years ever: ' The depths of despair'",
+        "ZEC Climbs Toward $1000 on ETF Inflows and Post-Quantum Upgrades",
+        "Have Ripple’s Biggest Partnership Announcements Historically Lifted XRP’s Price?"
       ],
-      "score": 50.0,
-      "reason": "Ethereum USD (ETH-USD) está em alta de 2.3%. Foi a que teve melhor movimento entre as criptomoedas acompanhadas. Nas notícias recentes: \"Bitcoin Struggles to Hold Recovery as Crypto ETFs Record $1.7B December Outflows\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+      "score": 55.0,
+      "reason": "Bitcoin USD (BTC-USD) está em alta de 3.2%. Foi a que teve melhor movimento entre as criptomoedas acompanhadas. Nas notícias recentes: \"Bitcoin is headed for its first back-to-back losing years ever: ' The depths of despair'\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
       "kind": "crypto"
     },
     "stocks": {
       "ticker": "PETR4.SA",
       "name": "PETROBRAS   PN  EDJ N2",
-      "price": 41.73,
-      "change_pct": -0.9,
+      "price": 41.8,
+      "change_pct": -0.74,
       "currency": "BRL",
       "dividend_yield": 0.1152,
-      "pe_ratio": 3.7901907,
+      "pe_ratio": 3.7965484,
       "sector": "Energy",
-      "market_cap": 570177290240,
+      "market_cap": 571133722624,
       "news": [
-        "Exxon Mobil Is Up 30% This Year and CNBC’s Jim Lebenthal Thinks the Energy Bull Market Is Just Beginning",
-        "Petrobras Taps Wind Power to Lower Costs and Diversify Portfolio",
-        "3 Oil Stocks Retail Investors Are Reading Up On As Hard Assets Return"
+        "Missed Ipiranga (BOVESPA:UGPA3)'s Rally? Here's What Holders Saw",
+        "Petrobras (PBR) Is Pumping Record Oil. Why Has the Stock Fallen 22%?",
+        "Exxon Mobil Is Up 30% This Year and CNBC’s Jim Lebenthal Thinks the Energy Bull Market Is Just Beginning"
       ],
       "score": 65.0,
-      "reason": "A ação PETROBRAS   PN  EDJ N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 11.5% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"Exxon Mobil Is Up 30% This Year and CNBC’s Jim Lebenthal Thinks the Energy Bull Market Is Just Beginning\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "reason": "A ação PETROBRAS   PN  EDJ N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 11.5% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"Missed Ipiranga (BOVESPA:UGPA3)'s Rally? Here's What Holders Saw\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "stock"
     },
     "fiis": {
-      "ticker": "HGBS11.SA",
-      "name": "FII HEDGEBS CI",
-      "price": 18.01,
-      "change_pct": 0.06,
+      "ticker": "TGAR11.SA",
+      "name": "FII TG ATIVOCI",
+      "price": 30.31,
+      "change_pct": 2.92,
       "currency": "BRL",
-      "dividend_yield": 0.1133,
-      "pe_ratio": 16.372726,
+      "dividend_yield": 0.1956,
+      "pe_ratio": null,
       "sector": "Real Estate",
-      "market_cap": 2325685504,
+      "market_cap": 714345088,
       "news": [],
-      "score": 50.0,
-      "reason": "O fundo imobiliário FII HEDGEBS CI (HGBS11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 11.3% ao ano) e o preço está em leve alta (0.1%). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "score": 60.0,
+      "reason": "O fundo imobiliário FII TG ATIVOCI (TGAR11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 19.6% ao ano) e o preço subiu 2.9% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "fii"
     }
   }
