@@ -1,14 +1,32 @@
 {
-  "updated_at": "2026-12-30T01:03:02.676891",
+  "updated_at": "2026-12-30T08:51:56.070372",
   "tips": {
-    "crypto": null,
+    "crypto": {
+      "ticker": "ETH-USD",
+      "name": "Ethereum USD",
+      "price": 1576.12,
+      "change_pct": 2.6,
+      "currency": "USD",
+      "dividend_yield": null,
+      "pe_ratio": null,
+      "sector": null,
+      "market_cap": 192894287872,
+      "news": [
+        "Solana Had Only 2 Green Months in 2026. Can 2027 Break the Pattern?",
+        "Was Bittensor Exploited? On-Chain Transfers Show a $12 Million Token Dump",
+        "21shares to Close Ethereum, Solana and Dogecoin ETFs, Bringing January Closures to Nine"
+      ],
+      "score": 50.0,
+      "reason": "Ethereum USD (ETH-USD) está em alta de 2.6%. Foi a que teve melhor movimento entre as criptomoedas acompanhadas. Nas notícias recentes: \"Solana Had Only 2 Green Months in 2026. Can 2027 Break the Pattern?\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+      "kind": "crypto"
+    },
     "stocks": {
       "ticker": "RENT3.SA",
       "name": "LOCALIZA    ON      NM",
       "price": 28.27,
       "change_pct": 2.28,
       "currency": "BRL",
-      "dividend_yield": 0.0824,
+      "dividend_yield": 0.08220000000000001,
       "pe_ratio": 7.211735,
       "sector": "Industrials",
       "market_cap": 31232649216,
@@ -27,13 +45,13 @@
       "price": 158.5,
       "change_pct": 2.35,
       "currency": "BRL",
-      "dividend_yield": 0.0852,
+      "dividend_yield": 0.0833,
       "pe_ratio": 10.755241,
       "sector": "Real Estate",
       "market_cap": 4470341632,
       "news": [],
       "score": 60.0,
-      "reason": "O fundo imobiliário FII KINEA   CI (KNRI11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 8.5% ao ano) e o preço subiu 2.4% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "reason": "O fundo imobiliário FII KINEA   CI (KNRI11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 8.3% ao ano) e o preço subiu 2.4% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "fii"
     }
   }
