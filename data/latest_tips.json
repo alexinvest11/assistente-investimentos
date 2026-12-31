@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-30T22:36:52.887139",
+  "updated_at": "2026-12-31T03:17:48.348930",
   "tips": {
     "crypto": {
       "ticker": "BTC-USD",
       "name": "Bitcoin USD",
-      "price": 49563.85,
-      "change_pct": 3.19,
+      "price": 50802.72,
+      "change_pct": 5.77,
       "currency": "USD",
       "dividend_yield": null,
       "pe_ratio": null,
       "sector": null,
-      "market_cap": 998108102656,
+      "market_cap": 1022584225792,
       "news": [
         "Bitcoin is headed for its first back-to-back losing years ever: ' The depths of despair'",
-        "ZEC Climbs Toward $1000 on ETF Inflows and Post-Quantum Upgrades",
-        "Have Ripple’s Biggest Partnership Announcements Historically Lifted XRP’s Price?"
+        "Bitcoin Just Recovered Above $50,000. Here’s Why",
+        "Cipher Digital Is No Longer Just A Bitcoin Miner"
       ],
-      "score": 55.0,
-      "reason": "Bitcoin USD (BTC-USD) está em alta de 3.2%. Foi a que teve melhor movimento entre as criptomoedas acompanhadas. Nas notícias recentes: \"Bitcoin is headed for its first back-to-back losing years ever: ' The depths of despair'\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+      "score": 75.0,
+      "reason": "Bitcoin USD (BTC-USD) subiu bastante nos últimos dias (5.8%). Por isso chamou atenção entre as principais criptomoedas. Nas notícias recentes: \"Bitcoin is headed for its first back-to-back losing years ever: ' The depths of despair'\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
       "kind": "crypto"
     },
     "stocks": {
       "ticker": "PETR4.SA",
       "name": "PETROBRAS   PN  EDJ N2",
-      "price": 41.8,
-      "change_pct": -0.74,
+      "price": NaN,
+      "change_pct": NaN,
       "currency": "BRL",
       "dividend_yield": 0.1152,
       "pe_ratio": 3.7965484,
@@ -35,23 +35,23 @@
         "Petrobras (PBR) Is Pumping Record Oil. Why Has the Stock Fallen 22%?",
         "Exxon Mobil Is Up 30% This Year and CNBC’s Jim Lebenthal Thinks the Energy Bull Market Is Just Beginning"
       ],
-      "score": 65.0,
-      "reason": "A ação PETROBRAS   PN  EDJ N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 11.5% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"Missed Ipiranga (BOVESPA:UGPA3)'s Rally? Here's What Holders Saw\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "score": 60.0,
+      "reason": "A ação PETROBRAS   PN  EDJ N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 11.5% ao ano). Nas notícias recentes: \"Missed Ipiranga (BOVESPA:UGPA3)'s Rally? Here's What Holders Saw\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "stock"
     },
     "fiis": {
-      "ticker": "TGAR11.SA",
-      "name": "FII TG ATIVOCI",
-      "price": 30.31,
-      "change_pct": 2.92,
+      "ticker": "HGLG11.SA",
+      "name": "FII HGLG PAXCI",
+      "price": NaN,
+      "change_pct": NaN,
       "currency": "BRL",
-      "dividend_yield": 0.1956,
-      "pe_ratio": null,
+      "dividend_yield": 0.09380000000000001,
+      "pe_ratio": 10.225807,
       "sector": "Real Estate",
-      "market_cap": 714345088,
+      "market_cap": 6317852160,
       "news": [],
-      "score": 60.0,
-      "reason": "O fundo imobiliário FII TG ATIVOCI (TGAR11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 19.6% ao ano) e o preço subiu 2.9% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+      "score": 40.0,
+      "reason": "O fundo imobiliário FII HGLG PAXCI (HGLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.4% ao ano). Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
       "kind": "fii"
     }
   }
