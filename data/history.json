@@ -1,45 +1,5 @@
 [
   {
-    "date": "2026-12-22 01:08",
-    "tips": {
-      "crypto": null,
-      "stocks": {
-        "ticker": "PETR4.SA",
-        "name": "PETROBRAS   PN      N2",
-        "price": 41.57,
-        "change_pct": 2.16,
-        "currency": "BRL",
-        "dividend_yield": 0.09140000000000001,
-        "pe_ratio": 3.7049909,
-        "sector": "Energy",
-        "market_cap": 567991074816,
-        "news": [
-          "Retirees Are Collecting Big Checks From These High-Yield Energy Stocks Heading Into 2027",
-          "Petrobras Stock And 2 Latin American Oil Producers Back In Focus",
-          "What Is SLB (SLB) Signaling With Its New Ultra Deepwater Subsea System?"
-        ],
-        "score": 80.0,
-        "reason": "A ação PETROBRAS   PN      N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 9.1% ao ano) e o preço subiu 2.2% recentemente. Nas notícias recentes: \"Retirees Are Collecting Big Checks From These High-Yield Energy Stocks Heading Into 2027\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "stock"
-      },
-      "fiis": {
-        "ticker": "HGLG11.SA",
-        "name": "FII HGLG PAXCI",
-        "price": 147.0,
-        "change_pct": 2.26,
-        "currency": "BRL",
-        "dividend_yield": 0.0989,
-        "pe_ratio": 10.089225,
-        "sector": "Real Estate",
-        "market_cap": 6233466880,
-        "news": [],
-        "score": 60.0,
-        "reason": "O fundo imobiliário FII HGLG PAXCI (HGLG11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 9.9% ao ano) e o preço subiu 2.3% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
-        "kind": "fii"
-      }
-    }
-  },
-  {
     "date": "2026-12-22 08:16",
     "tips": {
       "crypto": null,
@@ -1815,6 +1775,64 @@
     "date": "2027-01-01 09:04",
     "tips": {
       "crypto": null,
+      "stocks": {
+        "ticker": "PETR4.SA",
+        "name": "PETROBRAS   PN  EDJ N2",
+        "price": 41.8,
+        "change_pct": -0.74,
+        "currency": "BRL",
+        "dividend_yield": 0.1161,
+        "pe_ratio": 3.7965484,
+        "sector": "Energy",
+        "market_cap": 571133722624,
+        "news": [
+          "Sector Update: Energy Stocks Mostly Higher Pre-Bell Thursday",
+          "Petrobras' Mero Output Milestone Strengthens Its Growth Outlook",
+          "Missed Ipiranga (BOVESPA:UGPA3)'s Rally? Here's What Holders Saw"
+        ],
+        "score": 65.0,
+        "reason": "A ação PETROBRAS   PN  EDJ N2 (PETR4.SA) foi destacada porque distribui uma boa parte do resultado aos acionistas (cerca de 11.6% ao ano) e o preço está relativamente estável. Nas notícias recentes: \"Sector Update: Energy Stocks Mostly Higher Pre-Bell Thursday\". Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "stock"
+      },
+      "fiis": {
+        "ticker": "TGAR11.SA",
+        "name": "FII TG ATIVOCI",
+        "price": 30.31,
+        "change_pct": 2.92,
+        "currency": "BRL",
+        "dividend_yield": 0.19,
+        "pe_ratio": null,
+        "sector": "Real Estate",
+        "market_cap": 714345088,
+        "news": [],
+        "score": 60.0,
+        "reason": "O fundo imobiliário FII TG ATIVOCI (TGAR11.SA) foi destacada porque distribui uma boa parte do resultado aos cotistas (cerca de 19.0% ao ano) e o preço subiu 2.9% recentemente. Isso não é uma recomendação de compra — é só um destaque automático para você avaliar.",
+        "kind": "fii"
+      }
+    }
+  },
+  {
+    "date": "2027-01-01 17:51",
+    "tips": {
+      "crypto": {
+        "ticker": "ETH-USD",
+        "name": "Ethereum USD",
+        "price": 1620.85,
+        "change_pct": 1.45,
+        "currency": "USD",
+        "dividend_yield": null,
+        "pe_ratio": null,
+        "sector": null,
+        "market_cap": 198271401984,
+        "news": [
+          "Relay Starts Restoring Cross-Chain Swaps in Stages After New Year’s Day Shutdown",
+          "Bitcoin vs. Ethereum vs. XRP: What $100 Invested Every New Year Since 2018 Is Worth Today",
+          "Ethereum Lost 46% in 2026. Whales Are Now Buying the Wreckage"
+        ],
+        "score": 35.0,
+        "reason": "Ethereum USD (ETH-USD) teve variação de 1.4%. Foi destacada entre as principais criptomoedas do momento. Nas notícias recentes: \"Relay Starts Restoring Cross-Chain Swaps in Stages After New Year’s Day Shutdown\". Lembre-se: criptomoedas oscilam muito e o risco é alto. Isso não é recomendação de compra.",
+        "kind": "crypto"
+      },
       "stocks": {
         "ticker": "PETR4.SA",
         "name": "PETROBRAS   PN  EDJ N2",
