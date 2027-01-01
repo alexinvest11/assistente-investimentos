@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T01:04:12.354273",
+  "updated_at": "2027-01-01T09:04:39.573783",
   "tips": {
     "crypto": null,
     "stocks": {
@@ -9,7 +9,7 @@
       "change_pct": -0.74,
       "currency": "BRL",
       "dividend_yield": 0.1161,
-      "pe_ratio": 3.72549,
+      "pe_ratio": 3.7965484,
       "sector": "Energy",
       "market_cap": 571133722624,
       "news": [
